@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>الطريق إلى ألمانيا</title>
-<meta name="claude:search" content="Arabic phone app that guides a chemist from Syria to work in Germany. Twenty steps shown as a periodic table to tick off, German lessons with flashcards and spaced repetition, an Opportunity Card (Chancenkarte) points calculator, a searchable list of chemistry jobs, a job application tracker, and a page explaining the idea with a one-year plan. Also: German learning app, visa checklist.">
+<meta name="claude:search" content="Arabic phone app that guides a chemist from Syria to work in Germany. Twenty steps shown as a periodic table to tick off, a small German course with sounds, dialogues, spaced repetition and tests, an Opportunity Card (Chancenkarte) points calculator, a searchable list of chemistry jobs, a job application tracker, and a page explaining the idea with a one-year plan. Also: German learning app, visa checklist.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#062427);--ink:light-dark(#0a2c30,#eaf6f4);--dim:light-dark(#4a6669,#a3bfbf);--soft:light-dark(#e9f1f0,#0d3539);--line:light-dark(#c5d6d5,#235056);--hot:#ff6a3d;--deep:#00484f}
@@ -37,6 +37,7 @@ nav button{flex:1;max-width:140px;background:none;padding:6px 1px;font-size:14px
 label{display:block;margin:14px 0 4px;font-weight:500}
 input,select,textarea{width:100%;min-height:48px;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
 .ck{display:flex;gap:10px;align-items:center;font-weight:400;min-height:44px;margin:6px 0}.ck input{width:24px;min-height:24px;flex:none;accent-color:var(--hot)}
+h3[lang]{text-align:right}.ln{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;margin:8px 0;border-radius:12px;background:var(--soft)}.ln>:first-child{flex:1}.ln .sp{background:none}.me{background:light-dark(#ffe6dc,#4a2a1c);margin-inline-start:24px}.ln:not(.me){margin-inline-end:24px}.bl{min-height:52px;border-bottom:2px solid var(--line);font-size:20px;font-weight:700}.tk{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.tk button{background:var(--bg);border:1px solid var(--line)}
 .score{display:flex;align-items:baseline;gap:10px;font-size:20px}.score b{font-size:64px;line-height:1.1}
 dialog{border:0;border-radius:14px;background:var(--bg);color:var(--ink);width:min(560px,calc(100vw - 24px));max-height:88vh;padding:20px;overflow:auto}dialog::backdrop{background:#001a1dcc}
 dialog ul,main ul{padding-inline-start:20px;margin:8px 0}li{margin:6px 0}
@@ -57,9 +58,9 @@ details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointe
 <div id="io" hidden><label for="code">رمز الحفظ</label><textarea id="code" rows="3" dir="ltr"></textarea><button id="imgo" hidden>استرجع الآن</button></div><p id="iom" role="status"></p>
 <p class="dim">راجعنا المعلومات في 30 كانون الأول 2026. القوانين والمبالغ تتغيّر، فتأكّد من الموقع الرسمي قبل أن تدفع أو تسافر.</p></main></section>
 
-<section id="p1" hidden><header><div class="w"><h1>الألمانية</h1><p id="ds"></p></div></header><main class="w">
+<section id="p1" hidden><header><div class="w"><h1 id="hi">الألمانية</h1><p id="ds"></p></div></header><main class="w">
 <div id="home"><div class="card"><h3>تدريب اليوم</h3><p id="due"></p><button class="go" id="start">ابدأ التدريب</button></div>
-<h2>الدروس</h2><p class="dim">اقرأ الدرس واستمع إليه، ثم تدرّب. الكلمة التي تخطئ فيها تعود إليك أسرع.</p><div id="ls"></div>
+<h2>خمس وحدات أساسية</h2><p class="dim">في كل وحدة: حوار، وكلمات، وقاعدة صغيرة، وامتحان، ومهمّة كلام. تعود الكلمات بعد 1 و2 و4 و7 و15 و30 و60 يوماً، والكلمة المنسية تعود غداً.</p><div id="ls"></div><h2>للعمل والحياة</h2><div id="ls2"></div><h2>اسمك وتقدّمك</h2><label for="nm">اسمك (يبقى في هاتفك)</label><input id="nm" maxlength="30" autocomplete="given-name"><p><button id="sh2" style="width:100%">انسخ تقدّمي لأرسله لمن يتابعني</button></p><textarea id="rep" rows="7" readonly hidden aria-label="ملخّص التقدّم"></textarea><p id="repm" role="status"></p>
 <h2>دورات مجانية كاملة</h2><p>هذا التطبيق بداية ومراجعة يومية، ولا يكفي وحده لاجتياز امتحان A1. أضف إليه دورة كاملة:</p>
 <ul><li><a target="_blank" rel="noopener" href="https://www.dw.com/de/deutsch-lernen/s-2055">دويتشه فيله: تعلّم الألمانية</a></li><li><a target="_blank" rel="noopener" href="https://www.goethe.de/ins/jo/ar/spr/ueb/ele.html">معهد غوته: تمارين مجانية (بالعربية)</a></li><li><a target="_blank" rel="noopener" href="https://www.goethe.de/ins/au/en/spr/prf/ueb/pa1.html">نماذج امتحان غوته A1 وقائمة الكلمات</a></li></ul></div>
 <div id="les" hidden></div><div id="quiz" hidden></div></main></section>
@@ -92,9 +93,10 @@ details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointe
 <h2>ما هي الفكرة؟</h2><p>العمل في سوريا صعب، وألمانيا تبحث عن كيميائيين. بينك وبين الوظيفة أربعة أشياء: أوراق صحيحة، لغة كافية، صاحب عمل يقتنع بك، وتأشيرة. هذا التطبيق يقسم الأربعة إلى خطوات صغيرة، ويقول لك كل يوم ما هو التالي.</p>
 <h2>كيف تستعمل التطبيق؟</h2>
 <div class="row"><div><h3>الطريق</h3><p>20 خطوة بالترتيب. افتح المربّع، نفّذ، ثم ضع علامة «تم».</p></div><button data-tab="0">افتح</button></div>
-<div class="row"><div><h3>الألمانية</h3><p>تدريب قصير كل يوم. الكلمات الصعبة تعود إليك أكثر.</p></div><button data-tab="1">افتح</button></div>
+<div class="row"><div><h3>الألمانية</h3><p>خمس وحدات من الأصوات إلى المدينة، ثم كلمات المختبر والمقابلة.</p></div><button data-tab="1">افتح</button></div>
 <div class="row"><div><h3>النقاط</h3><p>تعرف هل تكفي نقاطك لبطاقة الفرصة وماذا ينقصك.</p></div><button data-tab="2">افتح</button></div>
 <div class="row"><div><h3>الوظائف</h3><p>ترى وظائف حقيقية، وتسجّل طلباتك، وتتدرّب على أسئلة المقابلة.</p></div><button data-tab="3">افتح</button></div>
+<h2>كيف نتعلّم الألمانية هنا؟</h2><p>لا تكفي طريقة واحدة. الفكرة من <a target="_blank" rel="noopener" href="https://www.scotthyoung.com/blog/2023/10/24/best-way-learn-language/">مقال سكوت يونغ</a>: امزج الاستماع والقراءة المفهومة، والكلام مع الناس، وبعض التدريب على الكلمات والقواعد.</p><ul><li>الشرح بالعربية، ثم تزيد الألمانية شيئاً فشيئاً.</li><li>الأصوات الصعبة على العرب أولاً، مثل p وü وö وch.</li><li>كلمات تحتاج إليها فعلاً، داخل حوار.</li><li>تتذكّر وتكتب بنفسك، ولا تكتفي بالقراءة.</li><li>تكلّم مع إنسان كل أسبوع. هذا ما لا يستطيع التطبيق أن يعوّضه.</li></ul>
 <h2>لماذا يمكن أن تنجح؟</h2><ul>
 <li><b>مهنتك مطلوبة.</b> الكيميائي ومهندس الكيمياء موجودان في <a target="_blank" rel="noopener" href="https://make-it-in-germany.com/pdf-mangelberufe-en">قائمة المهن المطلوبة في ألمانيا</a>.</li>
 <li><b>هناك طريقان وليس طريق واحد.</b> عقد عمل من سوريا، أو بطاقة الفرصة للبحث داخل ألمانيا. إذا تعثّر الأول يبقى الثاني.</li>
@@ -139,18 +141,51 @@ const S=[
 ['anm','Am','Anmeldung','تسجيل السكن',4,['سجّل عنوانك خلال أسبوعين من الانتقال إلى السكن.','تحتاج إلى ورقة من صاحب البيت.','بعد التسجيل تحصل على الرقم الضريبي.'],'https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/ErsteSchritte/ersteschritte-node.html','الخطوات الأولى (BAMF)'],
 ['abh','Au','Ausländerbehörde','الإقامة والتأمين',4,['اذهب إلى دائرة الأجانب لتطلب بطاقة الإقامة قبل انتهاء التأشيرة.','التأمين الصحي إلزامي.','افتح حساباً بنكياً للراتب والإيجار.']]];
 const L=[
-['التحية والتعارف','الفعل يأتي دائماً في المكان الثاني: Ich heiße Karim.',['Guten Morgen|صباح الخير','Guten Tag|نهارك سعيد','Auf Wiedersehen|إلى اللقاء','Danke|شكراً','Bitte|من فضلك / عفواً','Entschuldigung|عذراً','Wie heißen Sie?|ما اسمك؟ (رسمي)','Ich heiße ...|اسمي ...','Wie geht es Ihnen?|كيف حالك؟ (رسمي)','Mir geht es gut|أنا بخير','Freut mich|تشرّفت بك','Ich verstehe nicht|لا أفهم']],
+['الأصوات والتحية','الفعل يأتي دائماً في المكان الثاني: Ich heiße Karim.',['Guten Morgen|صباح الخير','Guten Tag|نهارك سعيد','Auf Wiedersehen|إلى اللقاء','Danke|شكراً','Bitte|من فضلك / عفواً','Entschuldigung|عذراً','Wie heißen Sie?|ما اسمك؟ (رسمي)','Ich heiße ...|اسمي ...','Wie geht es Ihnen?|كيف حالك؟ (رسمي)','Mir geht es gut|أنا بخير','Freut mich|تشرّفت بك','Ich verstehe nicht|لا أفهم']],
 ['الحديث عن نفسك','sein (يكون): ich bin، du bist، er ist، wir sind، Sie sind.',['Ich komme aus Syrien|أنا من سوريا','Ich wohne in ...|أسكن في ...','Ich bin Chemiker|أنا كيميائي','Ich spreche Arabisch|أتكلّم العربية','Ich lerne Deutsch|أتعلّم الألمانية','Wie alt sind Sie?|كم عمرك؟','ledig|أعزب','verheiratet|متزوّج','der Beruf|المهنة','das Studium|الدراسة الجامعية','die Universität|الجامعة','die Erfahrung|الخبرة']],
-['الأرقام','الآحاد قبل العشرات: 21 هي einundzwanzig، أي «واحد وعشرون» كما في العربية.',['eins|1','zwei|2','drei|3','vier|4','fünf|5','sechs|6','sieben|7','acht|8','neun|9','zehn|10','zwanzig|20','einundzwanzig|21','hundert|100','tausend|1000']],
-['الوقت والأيام','مع الأيام نستعمل am، ومع الساعة um: am Montag um 9 Uhr.',['der Montag|الاثنين','der Dienstag|الثلاثاء','der Mittwoch|الأربعاء','der Donnerstag|الخميس','der Freitag|الجمعة','der Samstag|السبت','der Sonntag|الأحد','heute|اليوم','morgen|غداً','gestern|أمس','Wie spät ist es?|كم الساعة؟','die Woche|الأسبوع','der Monat|الشهر','das Jahr|السنة']],
 ['الأكل والتسوّق','لكل اسم أداة: der مذكر، die مؤنث، das محايد. احفظ الاسم مع أداته.',['das Brot|الخبز','das Wasser|الماء','das Fleisch|اللحم','das Gemüse|الخضار','das Obst|الفاكهة','der Reis|الأرز','Was kostet das?|كم ثمن هذا؟','Ich möchte ...|أريد ... (بأدب)','Haben Sie ...?|هل لديكم ...؟','teuer|غالٍ','billig|رخيص','die Rechnung|الفاتورة']],
+['الوقت والأرقام','إذا بدأت بكلمة مثل heute يأتي الفعل بعدها مباشرة، ثم الفاعل: Heute arbeite ich. ومع الساعة نستعمل um.',['eins|1','zwei|2','drei|3','vier|4','fünf|5','zehn|10','der Montag|الاثنين','der Freitag|الجمعة','heute|اليوم','morgen|غداً','Wie spät ist es?|كم الساعة؟','die Woche|الأسبوع','das Jahr|السنة']],
 ['المدينة والمواصلات','للسؤال: Wo أين، Wohin إلى أين، Woher من أين.',['der Bahnhof|محطة القطار','der Flughafen|المطار','der Zug|القطار','die Fahrkarte|التذكرة','Wo ist ...?|أين ...؟','links|يسار','rechts|يمين','geradeaus|إلى الأمام','die Straße|الشارع','die Haltestelle|موقف الباص','Wann fährt der Zug?|متى ينطلق القطار؟','Ich brauche Hilfe|أحتاج إلى مساعدة']],
-['السكن','النفي: nicht مع الفعل والصفة، وkein مع الاسم: Ich habe keine Wohnung.',['die Wohnung|الشقّة','das Zimmer|الغرفة','die Miete|الإيجار','der Vermieter|صاحب البيت (المؤجّر)','die Kaution|التأمين (مبلغ الضمان)','der Mietvertrag|عقد الإيجار','die Küche|المطبخ','das Bad|الحمّام','der Schlüssel|المفتاح','die Adresse|العنوان','möbliert|مفروش','die Heizung|التدفئة']],
 ['الدوائر والتأشيرة','müssen (يجب) يدفع الفعل الثاني إلى آخر الجملة: Ich muss den Antrag ausfüllen.',['der Antrag|الطلب','das Formular|الاستمارة','ausfüllen|يملأ (استمارة)','der Reisepass|جواز السفر','die Botschaft|السفارة','der Termin|الموعد','die Unterschrift|التوقيع','die Gebühr|الرسوم','der Aufenthaltstitel|تصريح الإقامة','die Anmeldung|تسجيل السكن','Ich habe einen Termin|لديّ موعد','Welche Unterlagen brauche ich?|ما الأوراق التي أحتاجها؟']],
-['الصحة','Ich habe + عضو + schmerzen: Ich habe Kopfschmerzen.',['der Arzt|الطبيب','die Apotheke|الصيدلية','das Krankenhaus|المستشفى','die Krankenversicherung|التأمين الصحي','Ich bin krank|أنا مريض','Ich habe Schmerzen|عندي ألم','das Fieber|الحمّى','das Medikament|الدواء','der Notfall|الحالة الطارئة','die Krankmeldung|الإجازة المرضية']],
 ['في المختبر','كلمات كثيرة مركّبة: Labor + Mantel = der Labormantel. الأداة تتبع آخر كلمة.',['das Labor|المختبر','die Probe|العيّنة','die Lösung|المحلول','die Säure|الحمض','die Base|القاعدة','das Becherglas|الكأس الزجاجي (بيشر)','der Messkolben|الدورق الحجمي','die Pipette|الماصّة','die Waage|الميزان','die Messung|القياس','das Ergebnis|النتيجة','der Versuch|التجربة','der Stoff|المادة','die Konzentration|التركيز']],
 ['السلامة في المختبر','الأمر الرسمي: الفعل ثم Sie: Tragen Sie eine Schutzbrille!',['die Schutzbrille|نظّارة الحماية','die Handschuhe|القفّازات','der Labormantel|معطف المختبر','der Abzug|ساحبة الغازات','giftig|سام','ätzend|أكّال','brennbar|قابل للاشتعال','Vorsicht!|انتبه!','der Feuerlöscher|مطفأة الحريق','der Notausgang|مخرج الطوارئ','die Augendusche|مغسلة العيون','das Sicherheitsdatenblatt|صحيفة بيانات السلامة']],
-['العمل والمقابلة','الماضي: haben + الفعل في آخر الجملة: Ich habe in einem Labor gearbeitet.',['die Stelle|الوظيفة','die Bewerbung|طلب التوظيف','der Lebenslauf|السيرة الذاتية','das Zeugnis|الشهادة','das Gehalt|الراتب','der Arbeitsvertrag|عقد العمل','der Arbeitgeber|صاحب العمل','die Qualitätskontrolle|مراقبة الجودة','Ich habe Erfahrung mit ...|لديّ خبرة في ...','Wann kann ich anfangen?|متى أستطيع أن أبدأ؟','Ich arbeite gern im Team|أحب العمل ضمن فريق','Können Sie das bitte wiederholen?|هل يمكنك أن تعيد ذلك من فضلك؟']]];
+['العمل والمقابلة','الماضي: haben + الفعل في آخر الجملة: Ich habe in einem Labor gearbeitet.',['die Stelle|الوظيفة','die Bewerbung|طلب التوظيف','der Lebenslauf|السيرة الذاتية','das Zeugnis|الشهادة','das Gehalt|الراتب','der Arbeitsvertrag|عقد العمل','der Arbeitgeber|صاحب العمل','die Qualitätskontrolle|مراقبة الجودة','Ich habe Erfahrung mit ...|لديّ خبرة في ...','Wann kann ich anfangen?|متى أستطيع أن أبدأ؟','Ich arbeite gern im Team|أحب العمل ضمن فريق','Können Sie das bitte wiederholen?|هل يمكنك أن تعيد ذلك من فضلك؟']],
+['السكن','النفي: nicht مع الفعل والصفة، وkein مع الاسم: Ich habe keine Wohnung.',['die Wohnung|الشقّة','das Zimmer|الغرفة','die Miete|الإيجار','der Vermieter|صاحب البيت (المؤجّر)','die Kaution|التأمين (مبلغ الضمان)','der Mietvertrag|عقد الإيجار','die Küche|المطبخ','das Bad|الحمّام','der Schlüssel|المفتاح','die Adresse|العنوان','möbliert|مفروش','die Heizung|التدفئة']],
+['الصحة','Ich habe + عضو + schmerzen: Ich habe Kopfschmerzen.',['der Arzt|الطبيب','die Apotheke|الصيدلية','das Krankenhaus|المستشفى','die Krankenversicherung|التأمين الصحي','Ich bin krank|أنا مريض','Ich habe Schmerzen|عندي ألم','das Fieber|الحمّى','das Medikament|الدواء','der Notfall|الحالة الطارئة','die Krankmeldung|الإجازة المرضية']],
+['أرقام وأيام أخرى','الآحاد قبل العشرات: 21 هي einundzwanzig، أي «واحد وعشرون» كما في العربية. ومع الأيام نستعمل am: am Montag.',['sechs|6','sieben|7','acht|8','neun|9','zwanzig|20','einundzwanzig|21','hundert|100','tausend|1000','der Dienstag|الثلاثاء','der Mittwoch|الأربعاء','der Donnerstag|الخميس','der Samstag|السبت','der Sonntag|الأحد','gestern|أمس','der Monat|الشهر']]];
+// ---- German course. Five core units, then work and life. Word texts are save keys: do not rename them.
+const SND=[
+['p / b','Pass','Bass','في العربية لا يوجد p. أطبق شفتيك وأخرج هواء قوياً، كأنك تطفئ شمعة: Pass.','جواز','باس'],
+['ü','für','Tür','قل «إي» وأبقِ لسانك مكانه، ثم دوّر شفتيك كأنك تقول «أو».','لأجل','باب'],
+['ö','schön','hören','قل «إيه» ثم دوّر شفتيك.','جميل','يسمع'],
+['ä','spät','Käse','قريب من «إيه» مفتوحة.','متأخر','جبن'],
+['ch','ich','Bach','بعد i وe صوت ناعم بين «ش» و«هـ». بعد a وo وu يصير «خ».','أنا','جدول ماء'],
+['sch, st, sp','Schule','Straße','sch هي «ش». وst وsp في أول الكلمة تُلفظان «شت» و«شپ».','مدرسة','شارع'],
+['z','zehn','Zeit','«تس» دائماً، وليست «ز».','عشرة','وقت'],
+['w / v','Wasser','vier','w تُلفظ v بالأسنان على الشفة، وليست «و». وv تُلفظ غالباً «ف».','ماء','أربعة'],
+['ei / ie','mein','viel','ei تُلفظ «آي»، وie تُلفظ «إي» طويلة.','لي','كثير'],
+['آخر الكلمة','und','Tag','في آخر الكلمة d تصير t، وb تصير p، وg تصير k.','و','يوم']];
+const PAIR=[['Pass','Bass'],['packen','backen'],['Tür','Tour'],['schön','schon'],['Küche','Kuchen'],['wir','vier'],['Reise','Riese'],['zehn','sehn'],['Bett','bitte']];
+// dialogue line: speaker|German|Arabic. K is Karim, the learner's role.
+const U=[
+{id:'u1',w:0,d:['A|Guten Tag! Ich heiße Weber.|نهارك سعيد! اسمي فيبر.','K|Guten Tag, Frau Weber. Ich heiße Karim.|نهارك سعيد سيدة فيبر. اسمي كريم.','A|Freut mich. Wie geht es Ihnen?|تشرّفت بك. كيف حالك؟','K|Mir geht es gut, danke. Und Ihnen?|أنا بخير، شكراً. وأنتِ؟','A|Auch gut, danke. Sprechen Sie Deutsch?|بخير أيضاً، شكراً. هل تتكلّم الألمانية؟','K|Ein bisschen. Bitte sprechen Sie langsam.|قليلاً. تكلّمي ببطء من فضلك.','A|Kein Problem. Auf Wiedersehen!|لا مشكلة. إلى اللقاء!'],
+q:[['كيف حال كريم؟','بخير','مريض','متعب'],['ماذا يطلب كريم؟','أن تتكلّم ببطء','أن تكتب اسمها','أن تنتظره']],o:[['Ich heiße Karim','اسمي كريم'],['Wie geht es Ihnen','كيف حالك؟ (رسمي)']],t:['سلّم على شخص بالألمانية واسأله عن حاله.','عرّف بنفسك: الاسم فقط، ثم جملة ثانية.']},
+{id:'u2',w:1,d:['A|Woher kommen Sie?|من أين أنت؟','K|Ich komme aus Syrien.|أنا من سوريا.','A|Was sind Sie von Beruf?|ما مهنتك؟','K|Ich bin Chemiker.|أنا كيميائي.','A|Welche Sprachen sprechen Sie?|ما اللغات التي تتكلّمها؟','K|Ich spreche Arabisch und Englisch. Ich lerne jetzt Deutsch.|أتكلّم العربية والإنجليزية. أتعلّم الآن الألمانية.','A|Sind Sie verheiratet?|هل أنت متزوّج؟','K|Nein, ich bin ledig.|لا، أنا أعزب.'],
+q:[['ما مهنة كريم؟','كيميائي','طبيب','معلّم'],['ماذا يتعلّم الآن؟','الألمانية','الإنجليزية','الكيمياء']],o:[['Ich komme aus Syrien','أنا من سوريا'],['Ich lerne jetzt Deutsch','أتعلّم الآن الألمانية']],t:['تكلّم دقيقة عن نفسك: من أين أنت، ومهنتك، ولغاتك.','اسأل شخصاً عن مهنته وبلده.']},
+{id:'u3',w:2,d:['A|Guten Tag. Was möchten Sie?|نهارك سعيد. ماذا تريد؟','K|Ich möchte ein Brot, bitte.|أريد خبزاً من فضلك.','A|Gern. Noch etwas?|بكل سرور. شيء آخر؟','K|Haben Sie Reis?|هل لديكم أرز؟','A|Ja, hier.|نعم، تفضّل.','K|Was kostet das?|كم ثمن هذا؟','A|Das kostet fünf Euro zwanzig.|ثمنه خمسة يورو وعشرون سنتاً.','K|Hier, bitte. Danke!|تفضّلي. شكراً!'],
+q:[['ماذا اشترى كريم؟','خبزاً وأرزاً','لحماً وخضاراً','ماءً وفاكهة'],['كم دفع؟','5.20 يورو','2.50 يورو','20.50 يورو']],o:[['Ich möchte ein Brot','أريد خبزاً'],['Was kostet das','كم ثمن هذا؟']],t:['مثّل مع شخص: أنت الزبون وهو البائع. اطلب ثلاثة أشياء واسأل عن السعر.','سمِّ بالألمانية خمسة أشياء في مطبخك مع أداتها.']},
+{id:'u4',w:3,d:['A|Hallo Karim! Wie spät ist es?|مرحباً كريم! كم الساعة؟','K|Es ist neun Uhr.|الساعة التاسعة.','A|Hast du heute Zeit?|هل لديك وقت اليوم؟','K|Nein, heute arbeite ich.|لا، اليوم أعمل.','A|Und morgen?|وغداً؟','K|Morgen um zehn Uhr habe ich Zeit.|غداً في العاشرة لديّ وقت.','A|Gut, bis morgen!|حسناً، إلى الغد!'],
+q:[['ماذا يفعل كريم اليوم؟','يعمل','ينام','يسافر'],['متى لديه وقت؟','غداً في العاشرة','اليوم في التاسعة','غداً في التاسعة']],o:[['Heute arbeite ich','اليوم أعمل (ابدأ بكلمة اليوم)'],['Morgen habe ich Zeit','غداً لديّ وقت (ابدأ بكلمة غداً)']],t:['اتّفق مع شخص على موعد: اليوم والساعة.','قل ماذا تفعل اليوم وماذا تفعل غداً. ابدأ بـ Heute ثم Morgen.']},
+{id:'u5',w:4,d:['K|Entschuldigung, wo ist der Bahnhof?|عذراً، أين محطة القطار؟','A|Gehen Sie geradeaus und dann links.|اذهب إلى الأمام ثم إلى اليسار.','K|Ist das weit?|هل هي بعيدة؟','A|Nein, fünf Minuten zu Fuß.|لا، خمس دقائق مشياً.','K|Wann fährt der Zug nach Berlin?|متى ينطلق القطار إلى برلين؟','A|Um zehn Uhr.|في العاشرة.','K|Wo kaufe ich eine Fahrkarte?|أين أشتري تذكرة؟','A|Am Automaten, gleich hier rechts.|من الآلة، هنا إلى اليمين.'],
+q:[['كم تبعد المحطة؟','5 دقائق مشياً','10 دقائق بالباص','ساعة'],['أين التذاكر؟','في الآلة إلى اليمين','في القطار','في المحطة إلى اليسار']],o:[['Wo ist der Bahnhof','أين محطة القطار؟'],['Gehen Sie geradeaus','اذهب إلى الأمام']],t:['اشرح لشخص الطريق من بيتك إلى أقرب محل: links, rechts, geradeaus.','اسأل عن موعد القطار وسعر التذكرة.']},
+{id:'x1',w:5,d:['A|Guten Morgen. Haben Sie einen Termin?|صباح الخير. هل لديك موعد؟','K|Ja, um neun Uhr. Mein Name ist Karim Haddad.|نعم، في التاسعة. اسمي كريم حدّاد.','A|Ihren Reisepass, bitte.|جواز سفرك من فضلك.','K|Hier, bitte. Welche Unterlagen brauchen Sie noch?|تفضّلي. ما الأوراق الأخرى التي تحتاجونها؟','A|Sie müssen dieses Formular ausfüllen.|يجب أن تملأ هذه الاستمارة.','K|Wo muss ich unterschreiben?|أين يجب أن أوقّع؟','A|Hier unten, bitte.|هنا في الأسفل من فضلك.'],
+q:[['متى موعد كريم؟','في التاسعة','في العاشرة','ليس لديه موعد'],['ماذا يجب أن يملأ؟','استمارة','جواز سفر','فاتورة']],o:[['Ich habe einen Termin','لديّ موعد'],['Ich muss das Formular ausfüllen','يجب أن أملأ الاستمارة']],t:['مثّل موعداً في السفارة مع شخص يسألك عن أوراقك.']},
+{id:'x2',w:6,d:['A|Karim, ist die Probe fertig?|كريم، هل العيّنة جاهزة؟','K|Noch nicht. Ich muss die Lösung vorbereiten.|ليس بعد. يجب أن أحضّر المحلول.','A|Welche Säure brauchst du?|أي حمض تحتاج؟','K|Salzsäure, ein Mol pro Liter.|حمض كلور الماء، مول واحد في اللتر.','A|Trag bitte eine Schutzbrille!|البس نظّارة الحماية من فضلك!','K|Ja, natürlich. Das Ergebnis habe ich in einer Stunde.|نعم، طبعاً. النتيجة ستكون لديّ بعد ساعة.'],
+q:[['ماذا يحضّر كريم؟','المحلول','التقرير','الميزان'],['متى تكون النتيجة؟','بعد ساعة','غداً','بعد أسبوع']],o:[['Ich muss die Lösung vorbereiten','يجب أن أحضّر المحلول'],['Ist die Probe fertig','هل العيّنة جاهزة؟']],t:['اشرح تجربة بسيطة تعرفها بخمس جمل ألمانية قصيرة.']},
+{id:'x3',w:7},
+{id:'x4',w:8,d:['A|Warum möchten Sie bei uns arbeiten?|لماذا تريد العمل عندنا؟','K|Ich arbeite gern im Labor und möchte viel lernen.|أحب العمل في المختبر وأريد أن أتعلّم الكثير.','A|Haben Sie Erfahrung mit HPLC?|هل لديك خبرة في HPLC؟','K|Ja, ich habe zwei Jahre mit HPLC gearbeitet.|نعم، عملت بـ HPLC سنتين.','A|Wann können Sie anfangen?|متى يمكنك أن تبدأ؟','K|Ich brauche ein Visum. Danach kann ich sofort anfangen.|أحتاج إلى تأشيرة. بعدها أستطيع أن أبدأ فوراً.'],
+q:[['كم سنة عمل كريم بـ HPLC؟','سنتين','سنة','خمس سنوات'],['ماذا يحتاج قبل أن يبدأ؟','تأشيرة','شهادة قيادة','بيتاً']],o:[['Ich arbeite gern im Labor','أحب العمل في المختبر'],['Ich brauche ein Visum','أحتاج إلى تأشيرة']],t:['اطلب من شخص أن يقابلك كأنه صاحب العمل. قل فقط الخبرة التي لديك فعلاً.']},
+{id:'x5',w:9},{id:'x6',w:10},{id:'x7',w:11}];
 const IV=[['Erzählen Sie etwas über sich.','حدّثنا عن نفسك.','Ich komme aus Syrien und bin Chemiker. Ich habe an der Universität ... studiert.','أنا من سوريا وأعمل كيميائياً. درست في جامعة ...'],['Welche Erfahrung haben Sie im Labor?','ما خبرتك في المختبر؟','Ich habe Proben vorbereitet und Messungen durchgeführt.','حضّرت عيّنات وأجريت قياسات.'],['Warum möchten Sie bei uns arbeiten?','لماذا تريد العمل عندنا؟','Ich interessiere mich für Ihre Produkte und möchte im Labor arbeiten.','تهمّني منتجاتكم وأريد العمل في المختبر.'],['Wie gut ist Ihr Deutsch?','ما مستوى لغتك الألمانية؟','Ich lerne jeden Tag Deutsch. Mein Niveau ist A2.','أتعلّم الألمانية كل يوم. مستواي A2.'],['Wann können Sie anfangen?','متى يمكنك أن تبدأ؟','Ich brauche ein Visum. Danach kann ich sofort anfangen.','أحتاج إلى تأشيرة، وبعدها أستطيع أن أبدأ فوراً.']];
 // Jobs checked by hand on 2026-12-30. Shown until the live feed answers.
 const SNAP=[{"t": "Chemiker, Pharmazeutische Analytik", "c": "A&M STABTEST", "o": "Bergheim", "d": "2026-12-22", "k": "كيميائي", "p": "45,000 إلى 65,000 يورو في السنة", "n": ["ماجستير كيمياء أو كيمياء أغذية أو ما يعادله", "الخبرة في HPLC مفيدة وليست شرطاً", "إنجليزية جيدة جداً. الإعلان لا يذكر مستوى الألمانية", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/chemiker-2243227db9955d10/"},
@@ -168,14 +203,14 @@ const SNAP=[{"t": "Chemiker, Pharmazeutische Analytik", "c": "A&M STABTEST", "o"
 const FEED='https://eslamalmlah.github.io/tariq-almanya/jobs.json'; // hourly job list
 const ST=['سأقدّم','أرسلته','ردّوا','مقابلة','عرض عمل','رفض'];
 const W=[];L.forEach((l,li)=>l[2].forEach(x=>{const[d,a]=x.split('|');W.push({d,a,li})}));
-const KEY='tariq1',blank={done:{},w:{},days:[],pts:{},jobs:[],v:2};let s={...blank},cur=0,mem=false;
-const load=o=>{s={...blank,...o,v:2};if(!o.v)s.jobs=s.jobs.map(j=>({...j,s:j.s+1}))};
+const KEY='tariq1',blank={done:{},w:{},days:[],pts:{},jobs:[],u:{},name:'',v:3};let s={...blank},cur=0,mem=false;
+const load=o=>{s={...blank,...o,v:3};if(!o.v)s.jobs=s.jobs.map(j=>({...j,s:j.s+1}));if((o.v||0)<3)s.w=Object.fromEntries(Object.entries(s.w).map(([k,[b,d]])=>[k,[[0,1,3,4,5,6][b],d]]))};
 try{const r=localStorage.getItem(KEY);if(r)load(JSON.parse(r))}catch{mem=true}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{mem=true;$('iom').textContent='هذا المتصفّح لا يحفظ التقدّم. انسخ رمز الحفظ قبل أن تغلق الصفحة.'}};
 const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const TTS='speechSynthesis'in window;let vs=[];
 if(TTS){const g=()=>vs=speechSynthesis.getVoices();g();speechSynthesis.addEventListener?.('voiceschanged',g)}
-const say=t=>{if(!TTS)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/\.\.\./g,''));u.lang='de-DE';u.rate=.85;const v=vs.find(v=>/^de/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)};
+const say=(t,more,pitch)=>{if(!TTS)return;if(!more)speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/\.\.\./g,''));u.lang='de-DE';u.rate=.85;u.pitch=pitch||1;const v=vs.find(v=>/^de/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)};
 const SP=t=>TTS?`<button class="sp" data-say="${E(t)}" aria-label="استمع"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9zm12-1v8a4 4 0 0 0 0-8zm0-5v2a7 7 0 0 1 0 14v2a9 9 0 0 0 0-18z"/></svg></button>`:'';
 const road=()=>{const n=S.filter(x=>s.done[x[0]]).length,nx=S.find(x=>!s.done[x[0]]);
 $('sum').textContent=n?`أنجزت ${n} من ${S.length} خطوة`:'20 خطوة، من جواز السفر إلى أول يوم في ألمانيا. اضغط على أي مربّع.';
@@ -183,23 +218,73 @@ $('pt').innerHTML=S.map((x,i)=>`<button data-step="${i}" style="--c:${PH[x[4]][1
 $('key').innerHTML=PH.map(p=>`<span style="--c:${p[1]}">${p[0]}</span>`).join('');
 $('nh').textContent=nx?'خطوتك التالية: '+nx[3]:'أنجزت كل الخطوات. مبروك!';$('nt').textContent=nx?nx[5][0]:'';$('nb').hidden=!nx;$('nb').dataset.step=S.indexOf(nx)};
 const step=i=>{const x=S[i],d=s.done[x[0]];$('dg').innerHTML=`<h2 id="dgt" style="margin-top:0">${E(x[3])} <small lang="de">${E(x[2])}</small></h2><ul>${x[5].map(t=>`<li>${E(t)}</li>`).join('')}</ul>${x[6]?`<p><a target="_blank" rel="noopener" href="${E(x[6])}">${E(x[7])}</a></p>`:''}<div class="two"><button class="go" data-done="${x[0]}">${d?'ألغِ علامة «تم»':'تم'}</button><button data-x>أغلق</button></div>`;if(!$('dg').open)$('dg').showModal()};
+const GAP=[1,1,2,4,7,15,30,60],KNOWN=4; // days until a word returns, by box; box 0 = forgotten
 const due=()=>W.filter(w=>s.w[w.d]&&s.w[w.d][1]<=day()),fresh=()=>W.filter(w=>!s.w[w.d]);
-const german=()=>{const k=W.filter(w=>(s.w[w.d]||[0])[0]>=3).length;
+const box=w=>(s.w[w.d]||[0])[0],voice=()=>TTS&&vs.some(v=>/^de/i.test(v.lang));
+const unitOf=li=>U.find(u=>u.w===li);
+const german=()=>{const k=W.filter(w=>box(w)>=KNOWN).length;
+$('hi').textContent=s.name?`مرحباً ${s.name}`:'الألمانية';
 $('ds').textContent=`تعرف جيداً ${k} من ${W.length} كلمة وجملة. أيام التدريب: ${s.days.length}`;
-const a=due().length,b=Math.min(8,fresh().length);$('due').textContent=a+b?`${a} للمراجعة و${b} جديدة`:'لا شيء للمراجعة اليوم. عد غداً، أو تدرّب على درس.';$('start').hidden=!(a+b);
-$('ls').innerHTML=L.map((l,i)=>{const w=W.filter(w=>w.li===i),p=Math.round(100*w.reduce((t,w)=>t+Math.min(3,(s.w[w.d]||[0])[0]),0)/(3*w.length));return`<div class="row"><div><h3>${i+1}. ${E(l[0])}</h3><div class="bar" role="img" aria-label="${p}%"><i style="width:${p}%"></i></div></div><button data-les="${i}">افتح</button></div>`}).join('')};
+const a=due().length,b=Math.min(8,fresh().length);$('due').textContent=a+b?`${a} للمراجعة و${b} جديدة`:'لا شيء للمراجعة اليوم. عد غداً، أو تدرّب على وحدة.';$('start').hidden=!(a+b);
+const row=u=>{const l=L[u.w],w=W.filter(w=>w.li===u.w),p=Math.round(100*w.reduce((t,w)=>t+Math.min(KNOWN,box(w)),0)/(KNOWN*w.length)),r=s.u[u.id];return`<div class="row"><div><h3>${E(l[0])}</h3><div class="bar" role="img" aria-label="${p}%"><i style="width:${p}%"></i></div>${u.q?`<span class="dim">${r==null?'الامتحان: لم يبدأ':r>=80?`نجحت في الامتحان: ${r}%`:`أفضل نتيجة: ${r}%، والنجاح من 80%`}</span>`:''}</div><button data-les="${U.indexOf(u)}">افتح</button></div>`};
+$('ls').innerHTML=U.slice(0,5).map(row).join('');$('ls2').innerHTML=U.slice(5).map(row).join('')};
 const pane=n=>['home','les','quiz'].forEach(i=>$(i).hidden=i!==n);
-const lesson=i=>{const l=L[i];pane('les');$('les').innerHTML=`<button data-home style="margin-top:16px">رجوع إلى الدروس</button><h2>${E(l[0])}</h2><div class="card"><h3>قاعدة صغيرة</h3><p>${E(l[1])}</p></div>${TTS?'<p class="dim">إذا لم تسمع صوتاً ألمانياً، ثبّت اللغة الألمانية من إعدادات «تحويل النص إلى كلام» في هاتفك.</p>':''}${W.filter(w=>w.li===i).map(w=>`<div class="row"><div><b lang="de">${E(w.d)}</b><br><span class="dim">${E(w.a)}</span></div>${SP(w.d)}</div>`).join('')}<p><button class="go" data-train="${i}">تدرّب على هذا الدرس</button></p>`;scrollTo(0,0)};
+const noVoice='<p class="dim">إذا لم تسمع صوتاً ألمانياً، ثبّت اللغة الألمانية من إعدادات «تحويل النص إلى كلام» في هاتفك.</p>';
+let cu=0,showAr=true,role=false;
+const talk=()=>{const u=U[cu];$('dlg').innerHTML=u.d.map((x,i)=>{const[k,d,a]=x.split('|'),me=k==='K',hide=role&&me;return`<div class="ln ${me?'me':''}"><div><b lang="de" ${hide?`data-rev="${i}"`:''}>${hide?'...':E(d)}</b>${showAr||hide?`<br><span class="dim">${E(a)}</span>`:''}</div>${hide?`<button data-show="${i}">اكشف</button>`:SP(d)}</div>`}).join('');
+$('tr').textContent=showAr?'أخفِ الترجمة':'أظهر الترجمة';$('rl').textContent=role?'أظهر كل الحوار':'مثّل دور كريم'};
+const lesson=i=>{cu=i;const u=U[i],l=L[u.w];role=false;showAr=i<2;pane('les');
+$('les').innerHTML=`<button data-home style="margin-top:16px">رجوع إلى الوحدات</button><h2>${E(l[0])}</h2>${TTS&&!voice()?noVoice:''}
+${i===0?`<h2>الأصوات أولاً</h2><p>اسمع كل كلمة وأعدها بصوت عالٍ ثلاث مرات.</p>${SND.map(x=>`<div class="row" style="flex-wrap:wrap"><div style="flex:1 1 100%"><h3 ${/[a-zäöü]/.test(x[0])?'lang="de"':''}>${E(x[0])}</h3><p>${E(x[3])}</p></div>${[1,2].map(k=>`<div style="flex:1 1 130px;display:flex;gap:8px;align-items:center">${SP(x[k])}<span><b lang="de">${E(x[k])}</b><br><span class="dim">${E(x[k+3])}</span></span></div>`).join('')}</div>`).join('')}${voice()?'<p><button data-pairs style="width:100%">لعبة الأذن: أي كلمة سمعت؟</button></p>':''}`:''}
+${u.d?`<h2>الحوار</h2><p class="dim">${i<2?'اسمع واقرأ مع الترجمة.':'اسمع أولاً وحاول أن تفهم بدون ترجمة.'} بعدها مثّل دور كريم: قل جملته بصوت عالٍ، ثم اكشفها.</p>${TTS?'<button data-playall style="width:100%">اسمع الحوار كاملاً</button>':''}<div class="two"><button id="tr" data-tr></button><button id="rl" data-role></button></div><div id="dlg"></div>`:''}
+<h2>الكلمات</h2>${W.filter(w=>w.li===u.w).map(w=>`<div class="row"><div><b lang="de">${E(w.d)}</b><br><span class="dim">${E(w.a)}</span></div>${SP(w.d)}</div>`).join('')}
+<div class="card"><h3>قاعدة صغيرة</h3><p>${E(l[1])}</p></div>
+<button class="go" data-train="${i}">تدرّب على الكلمات</button>${u.q?`<p><button data-test="${i}" style="width:100%">امتحان صغير</button></p>`:''}
+${u.t?`<h2>تكلّم مع إنسان</h2><p>التطبيق لا يستطيع أن يصحّح كلامك الحر. تدرّب مع قريب أو صديق يعرف الألمانية، ولو 10 دقائق في مكالمة:</p><ul>${u.t.map(x=>`<li>${E(x)}</li>`).join('')}</ul>`:''}`;
+if(u.d)talk();scrollTo(0,0)};
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let q=[],tot=0,good=0,ans=null;
-const run=ws=>{q=mix(ws).map(w=>({w,first:true}));tot=q.length;good=0;if(tot){pane('quiz');ask()}};
-const ask=()=>{const c=q[0];ans=null;if(!c){if(!s.days.includes(day()))s.days.push(day());save();german();$('quiz').innerHTML=`<div class="card"><p class="q">${good} من ${tot} من أول محاولة</p><p>${good===tot?'ممتاز. ستعود هذه الكلمات بعد أيام للمراجعة.':'الكلمات التي أخطأت فيها ستعود إليك قريباً.'}</p><button class="go" data-home>تم</button></div>`;return}
-const toAr=(s.w[c.w.d]||[0])[0]%2===0,f=toAr?'a':'d';const o=mix([c.w,...mix(W.filter(w=>w.li===c.w.li&&w!==c.w)).slice(0,3)]);c.o=o;
-$('quiz').innerHTML=`<p class="dim" style="margin-top:16px">بقي ${q.length}</p><div class="bar"><i style="width:${100*(tot-new Set(q.map(x=>x.w)).size)/tot}%"></i></div><div class="card"><p>${toAr?'ما معنى':'كيف تقول بالألمانية'}</p><p class="q" ${toAr?'lang="de"':''}>${E(toAr?c.w.d:c.w.a)}</p>${toAr?`<p style="text-align:center">${SP(c.w.d)}</p>`:''}<div class="op">${o.map((w,i)=>`<button data-op="${i}" ${toAr?'':'lang="de"'}>${E(w[f])}</button>`).join('')}</div><p id="fb" role="status"></p><button class="go" id="nx" data-next hidden>التالي</button></div><button data-home>أنهِ التدريب</button>`};
-const pick=i=>{if(ans!==null)return;ans=i;const c=q[0],ok=c.o[i]===c.w,b=$('quiz').querySelectorAll('[data-op]');b.forEach((e,j)=>{if(c.o[j]===c.w)e.className='ok';else if(j===i)e.className='no'});
-$('fb').innerHTML=(ok?'صحيح. ':'الجواب الصحيح: ')+D(c.w.d)+' = '+E(c.w.a);say(c.w.d);
-const box=(s.w[c.w.d]||[0])[0];if(c.first){const n=ok?Math.min(5,box+1):0;s.w[c.w.d]=[n,day([0,1,3,7,14,30][n])];if(ok)good++}
-q.shift();if(!ok)q.splice(Math.min(3,q.length),0,{w:c.w,first:false});save();$('nx').hidden=false;$('nx').focus()};
+// typed answers: umlauts may be written ae/oe/ue/ss or left out, punctuation and capitals do not count
+const norm=t=>t.toLowerCase().replace(/ß/g,'ss').replace(/[.,!?()]/g,'').replace(/\s+/g,' ').trim();
+const same=(a,b)=>{a=norm(a);b=norm(b);const x=t=>t.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue'),y=t=>t.replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u');return x(a)===x(b)||a===y(b)};
+const kindFor=w=>{const b=box(w),ty=w.d.length<=26&&!w.d.includes('...');return b===0?'ar':b===1?'de':b===2?(voice()?'hear':'ar'):ty?'type':'de'};
+let q=[],tot=0,good=0,ans=null,mode='',tid='',put=[],again=null;
+const begin=(items,m,id)=>{q=items;tot=q.length;good=0;mode=m;tid=id||'';if(tot){pane('quiz');ask();scrollTo(0,0)}};
+const run=(ws,back)=>{again=back;begin(mix(ws).map(w=>({k:kindFor(w),w,first:true})),'train')};
+const exam=i=>{const u=U[i],ws=mix(W.filter(w=>w.li===u.w&&!w.d.includes('...'))),ks=['ar','de','de',voice()?'hear':'ar','type','type'];const sh=ws.filter(w=>w.d.length<=26);const it=[];ks.forEach(k=>{const p=k==='type'?sh.find(w=>!it.some(x=>x.w===w)):ws.find(w=>!it.some(x=>x.w===w));if(p)it.push({k,w:p})});
+begin([...it,...u.q.map(c=>({k:'comp',c})),...u.o.map(o=>({k:'order',o}))],'test',u.id);again=()=>lesson(i)};
+const pairs=()=>{again=()=>lesson(0);begin(mix(PAIR).map(p=>{const m=mix(p);return{k:'pair',p:m,r:m[Math.floor(Math.random()*2)]}}),'pair')};
+const HEAD=(ar,de)=>{const c=q[0],adv=c.w&&c.w.li>=2;return adv?`<p><span lang="de">${de}</span> <span class="dim">${ar}</span></p>`:`<p>${ar}</p>`};
+const opts=(o,de)=>`<div class="op">${o.map((x,i)=>`<button data-op="${i}" ${de?'lang="de"':''}>${E(x)}</button>`).join('')}</div>`;
+const ask=()=>{const c=q[0];ans=null;put=[];
+if(!c){if(!s.days.includes(day()))s.days.push(day());const pc=Math.round(100*good/tot);if(mode==='test')s.u[tid]=Math.max(s.u[tid]||0,pc);save();german();
+$('quiz').innerHTML=`<div class="card"><p class="q">${good} من ${tot}</p><p>${mode==='test'?(pc>=80?'نجحت! انتقل إلى الوحدة التالية، وستعود الكلمات للمراجعة.':'تحتاج إلى 80% للنجاح. راجع الحوار والكلمات ثم أعد الامتحان.'):mode==='pair'?'أعد الكلمات التي أخطأت فيها بصوت عالٍ.':good===tot?'ممتاز. ستعود هذه الكلمات بعد أيام للمراجعة.':'الكلمات التي نسيتها ستعود إليك غداً.'}</p><button class="go" data-back>تم</button></div>`;return}
+let h='';const w=c.w;if(['ar','de','hear'].includes(c.k)){c.o=mix([w,...mix(W.filter(x=>x.li===w.li&&x!==w&&x.a!==w.a)).slice(0,3)]);c.i=c.o.indexOf(w)}
+if(c.k==='ar')h=HEAD('ما معنى','Was bedeutet das?')+`<p class="q" lang="de">${E(w.d)}</p><p style="text-align:center">${SP(w.d)}</p>`+opts(c.o.map(x=>x.a));
+if(c.k==='de')h=HEAD('كيف تقول بالألمانية','Wie sagt man das?')+`<p class="q">${E(w.a)}</p>`+opts(c.o.map(x=>x.d),1);
+if(c.k==='hear')h=HEAD('اسمع ثم اختر المعنى','Hören Sie. Was bedeutet das?')+`<p style="text-align:center">${SP(w.d)}</p>`+opts(c.o.map(x=>x.a));
+if(c.k==='type')h=HEAD('اكتب بالألمانية','Schreiben Sie auf Deutsch.')+`<p class="q">${E(w.a)}</p><form id="tf"><label for="ta">الجواب</label><input id="ta" lang="de" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="two">${['ä','ö','ü','ß'].map(x=>`<button type="button" data-um="${x}">${x}</button>`).join('')}</div><p class="dim">اكتب الاسم مع أداته der أو die أو das.</p><button class="go">تحقّق</button></form>`;
+if(c.k==='comp'){const o=mix(c.c.slice(1));c.i=o.indexOf(c.c[1]);h=`<p>من الحوار</p><p class="q" style="font-size:22px">${E(c.c[0])}</p>`+opts(o)}
+if(c.k==='pair'){c.i=c.p.indexOf(c.r);h=`<p>أي كلمة سمعت؟</p><p style="text-align:center">${SP(c.r)}</p>`+opts(c.p,1)}
+if(c.k==='order'){const a=c.o[0].split(' ');do c.t=mix(a);while(c.t.join()===a.join());h=`<p>رتّب الجملة</p><p class="q" style="font-size:22px">${E(c.o[1])}</p><p id="bl" class="bl" lang="de"></p><div class="tk" lang="de">${c.t.map((x,i)=>`<button data-tok="${i}">${E(x)}</button>`).join('')}</div><button data-undo>امسح</button>`}
+$('quiz').innerHTML=`<p class="dim" style="margin-top:16px">بقي ${q.length}</p><div class="bar"><i style="width:${Math.max(0,100*(tot-q.length)/tot)}%"></i></div><div class="card">${h}<p id="fb" role="status"></p><button class="go" id="nx" data-next hidden>التالي</button></div><button data-back>أنهِ التدريب</button>`;
+if(c.k==='hear'||c.k==='pair')say(c.k==='pair'?c.r:w.d)};
+const grade=ok=>{const c=q[0],w=c.w,sol=w?w.d:c.k==='comp'?'':c.k==='pair'?c.r:c.o[0];
+$('fb').innerHTML=(ok?'صحيح. ':'الجواب الصحيح: ')+(sol?D(sol)+(w?' = '+E(w.a):''):ok?'':E(c.c[1]));if(sol)say(sol);if(ok&&c.first!==false)good++;
+if(mode==='train'&&c.first){const n=ok?Math.min(7,box(w)+1):0;s.w[w.d]=[n,day(GAP[n])]}
+q.shift();if(!ok&&mode==='train')q.splice(Math.min(3,q.length),0,{k:'ar',w,first:false});save();$('nx').hidden=false;$('nx').focus()};
+const pick=i=>{if(ans!==null)return;ans=i;const c=q[0];$('quiz').querySelectorAll('[data-op]').forEach((e,j)=>{if(j===c.i)e.className='ok';else if(j===i)e.className='no'});grade(i===c.i)};
+const tok=i=>{const c=q[0];if(ans!==null||put.includes(i))return;put.push(i);paint();if(put.length===c.t.length){ans=1;grade(put.map(x=>c.t[x]).join(' ')===c.o[0])}};
+const paint=()=>{const c=q[0];$('bl').textContent=put.map(x=>c.t[x]).join(' ');$('quiz').querySelectorAll('[data-tok]').forEach((e,i)=>e.disabled=put.includes(i))};
+$('quiz').addEventListener('submit',e=>{e.preventDefault();if(ans!==null||!$('ta').value.trim())return;ans=1;$('ta').readOnly=true;e.target.querySelector('.go').hidden=true;grade(same($('ta').value,q[0].w.d))});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.test)exam(+d.test);else if('pairs'in d)pairs();else if('playall'in d){speechSynthesis.cancel();U[cu].d.forEach(x=>say(x.split('|')[1],1,x[0]==='K'?.8:1.15))}
+else if('tr'in d){showAr=!showAr;talk()}else if('role'in d){role=!role;talk()}
+else if(d.show){const x=U[cu].d[+d.show].split('|')[1];$('dlg').querySelector(`[data-rev="${d.show}"]`).textContent=x;b.hidden=true;say(x)}
+else if(d.tok)tok(+d.tok);else if('undo'in d){if(ans===null){put=[];paint()}}
+else if(d.um){const t=$('ta');if(t&&!t.readOnly){t.setRangeText(d.um,t.selectionStart,t.selectionEnd,'end');t.focus()}}
+else if('back'in d){if(TTS)speechSynthesis.cancel();if(again)again();else{pane('home');german()}}});
+$('nm').addEventListener('change',()=>{s.name=$('nm').value.trim().slice(0,30);save();german()});
+$('sh2').onclick=async()=>{const t=`الطريق إلى ألمانيا\n${s.name?s.name+'\n':''}الخطوات: ${S.filter(x=>s.done[x[0]]).length} من ${S.length}\nالكلمات التي أعرفها جيداً: ${W.filter(w=>box(w)>=KNOWN).length} من ${W.length}\nالامتحانات: ${U.filter(u=>s.u[u.id]>=80).length} من ${U.filter(u=>u.q).length}\nأيام التدريب: ${s.days.length}\nطلبات العمل: ${s.jobs.filter(j=>j.s>0).length}`;$('rep').hidden=false;$('rep').value=t;try{await navigator.clipboard.writeText(t);$('repm').textContent='تم النسخ. الصقه في رسالة.'}catch{$('rep').select();$('repm').textContent='انسخ النص من المربّع.'}};
 const PF=['age','xp','de','en'],PC=['sh','pa','st','pr'];
 const points=()=>{const v=i=>+$(i).value||0,n=PF.reduce((t,i)=>t+v(i),0)+$('sh').checked+4*$('pa').checked+$('st').checked+$('pr').checked;
 $('sc').textContent=n;$('sb').style.width=Math.min(100,n/6*100)+'%';
@@ -220,14 +305,14 @@ try{const r=await fetch(f,{cache:'no-store'});if(!r.ok)return;const o=await r.js
 const h=Math.max(0,Math.round((Date.now()-Date.parse(o.at))/36e5));src(`${AV.length} وظيفة من موقع وكالة العمل الألمانية. آخر تحديث ${h<1?'قبل أقل من ساعة':h<48?`قبل ${h} ساعة`:`قبل ${Math.round(h/24)} يوماً`}.`)}catch{}};
 const T=['الطريق','الألمانية','النقاط','الوظائف','الفكرة'];
 const tab=i=>{cur=i;T.forEach((_,k)=>$('p'+k).hidden=k!==i);$('nav').innerHTML=T.map((t,k)=>`<button role="tab" aria-selected="${k===i}" data-tab="${k}">${t}</button>`).join('');scrollTo(0,0)};
-const all=()=>{PF.forEach(i=>$(i).value=s.pts[i]??'');PC.forEach(i=>$(i).checked=s.pts[i]??i==='sh');road();german();points();jobs();avail()};
+const all=()=>{PF.forEach(i=>$(i).value=s.pts[i]??'');PC.forEach(i=>$(i).checked=s.pts[i]??i==='sh');$('nm').value=s.name;road();german();points();jobs();avail()};
 $('iv').innerHTML=IV.map(x=>`<details><summary>${D(x[0])}<br><span class="dim">${E(x[1])}</span></summary><div class="row"><div>${D(x[2])}<br><span class="dim">${E(x[3])}</span></div>${SP(x[2])}</div></details>`).join('');
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b){if(e.target===$('dg'))$('dg').close();return}const d=b.dataset;
 if(d.say)say(d.say);else if(d.tab)tab(+d.tab);else if(d.step)step(+d.step);else if(d.done){s.done[d.done]?delete s.done[d.done]:s.done[d.done]=day();save();road();$('dg').close()}
-else if('x'in d)$('dg').close();else if(d.les)lesson(+d.les);else if('home'in d){pane('home');german()}else if(d.train)run(W.filter(w=>w.li===+d.train));
+else if('x'in d)$('dg').close();else if(d.les)lesson(+d.les);else if('home'in d){pane('home');german()}else if(d.train){const i=+d.train;run(W.filter(w=>w.li===U[i].w),()=>lesson(i))}
 else if(d.op)pick(+d.op);else if('next'in d)ask();else if(d.want){const j=AV[+d.want];s.jobs.unshift({c:j.c,r:j.t,t:day(),s:0,u:j.u});save();jobs();avail()}else if(d.del){s.jobs.splice(+d.del,1);save();jobs();avail()}});
 $('jq').addEventListener('input',()=>{shown=6;avail()});$('jk').addEventListener('change',()=>{shown=6;avail()});$('more').onclick=()=>{shown+=10;avail()};
-$('start').onclick=()=>run([...due().slice(0,20),...fresh().slice(0,8)]);
+$('start').onclick=()=>run([...due().slice(0,20),...fresh().slice(0,8)],null);
 [...PF,...PC].forEach(i=>$(i).addEventListener('change',()=>{s.pts[i]=PF.includes(i)?$(i).value:$(i).checked;save();points()}));
 $('jl').addEventListener('change',e=>{const j=s.jobs[e.target.dataset.job];if(j){if(!j.s&&+e.target.value)j.t=day();j.s=+e.target.value;save();jobs()}});
 $('jf').addEventListener('submit',e=>{e.preventDefault();const c=$('co').value.trim();if(!c)return;s.jobs.unshift({c,r:$('ro').value.trim(),t:day(),s:1});save();e.target.reset();jobs()});

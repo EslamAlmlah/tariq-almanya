@@ -3,8 +3,8 @@
 import { writeFile } from 'node:fs/promises';
 const BASE = process.env.JOBS_API || 'https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs';
 const QUERIES = ['Chemiker', 'Chemielaborant', 'Chemieingenieur', 'Qualitätskontrolle Chemie', 'Chemie Labor'];
-const SKIP = /ausbildung|auszubild|azubi|student|praktik|professor|postdoc|doktorand|lehrer|vertrieb|sales/i;
-const kind = t => /ingenieur|engineer/i.test(t) ? 'هندسة كيميائية' : /qualit|\bqc\b|\bqa\b/i.test(t) ? 'مراقبة الجودة'
+const SKIP = /ausbildung|auszubild|azubi|student|praktik|professor|postdoc|doktorand|lehrer|vertrieb|sales|helfer|produktionsmitarbeiter|sichter|landesintern|medizinisch|\bmtl|\bmta|arzt|ärzt|hämatolog|klinische|administrator/i;
+const kind = t => /chemiker/i.test(t) && !/ingenieur/i.test(t) ? 'كيميائي' : /ingenieur|engineer/i.test(t) ? 'هندسة كيميائية' : /qualit|\bqc\b|\bqa\b/i.test(t) ? 'مراقبة الجودة'
   : /labor|\bcta\b|assisten|analyst/i.test(t) ? 'مختبر' : /chemiker|chemist|scientist/i.test(t) ? 'كيميائي'
   : /produktion|chemikant/i.test(t) ? 'إنتاج' : null;
 const jobs = new Map();
@@ -22,7 +22,8 @@ for (const was of QUERIES) {
     }
   } catch (e) { failed++; console.error(was, e.message); }
 }
-const list = [...jobs.values()].sort((a, b) => b.d.localeCompare(a.d)).slice(0, 200);
+const unique = new Map([...jobs.values()].map(j => [[j.t, j.c, j.o].join('|').toLowerCase(), j]));
+const list = [...unique.values()].sort((a, b) => b.d.localeCompare(a.d)).slice(0, 200);
 if (!list.length) { console.error('No jobs fetched'); process.exit(1); }
 await writeFile(process.env.OUT || 'site/jobs.json', JSON.stringify({ at: new Date().toISOString(), jobs: list }));
 console.log(`${list.length} jobs, ${failed} failed queries`);

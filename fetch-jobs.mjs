@@ -26,3 +26,4 @@ const list = [...jobs.values()].sort((a, b) => b.d.localeCompare(a.d)).slice(0, 
 if (!list.length) { console.error('No jobs fetched'); process.exit(1); }
 await writeFile(process.env.OUT || 'site/jobs.json', JSON.stringify({ at: new Date().toISOString(), jobs: list }));
 console.log(`${list.length} jobs, ${failed} failed queries`);
+for (const j of list.slice(0, 200)) console.log(['JOB', j.d, j.k, j.t, j.c, j.o].join(' | '));

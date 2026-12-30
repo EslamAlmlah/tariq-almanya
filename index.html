@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الطريق إلى ألمانيا</title>
+<meta name="claude:search" content="Arabic phone app that guides a chemist from Syria to work in Germany. Twenty steps shown as a periodic table to tick off, German lessons with flashcards and spaced repetition, an Opportunity Card (Chancenkarte) points calculator, a searchable list of chemistry jobs, a job application tracker, and a page explaining the idea with a one-year plan. Also: German learning app, visa checklist.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#062427);--ink:light-dark(#0a2c30,#eaf6f4);--dim:light-dark(#4a6669,#a3bfbf);--soft:light-dark(#e9f1f0,#0d3539);--line:light-dark(#c5d6d5,#235056);--hot:#ff6a3d;--deep:#00484f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Readex Pro",Tahoma,"Noto Sans Arabic",sans-serif;overflow-x:clip;padding-bottom:84px}
+header{background:var(--deep);color:#fff;padding:22px 16px 26px}
+.w{max-width:720px;margin:auto}
+h1{font-size:32px;line-height:1.2;margin:0 0 4px}h2{font-size:22px;line-height:1.35;margin:28px 0 8px}h3{font-size:17px;margin:0}
+p{margin:6px 0}main{padding:0 16px}small,.dim{color:var(--dim);font-size:14px}header small{color:#bfe0dd}
+[lang=de]{direction:ltr;unicode-bidi:isolate}
+a{color:light-dark(#00636c,#7fd6d0)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;min-height:44px;border-radius:8px;background:var(--soft);padding:8px 16px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.go{background:var(--hot);color:#2b0c00;font-weight:700;width:100%;min-height:52px}
+.pt{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:16px 0 12px}
+.pt button{aspect-ratio:1/1.12;padding:5px 3px;border-radius:4px;background:#0c5c63;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:space-between;position:relative;line-height:1.2}
+.pt b{font-size:clamp(20px,6.5vw,34px);line-height:1}.pt i{font-style:normal;font-size:13px;align-self:flex-start;padding-inline-start:3px}.pt span{font-size:clamp(11px,3vw,14px)}
+.pt .done{background:var(--c);color:#0a2c30}.pt .next{outline:3px solid var(--hot);outline-offset:1px}
+.key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}.key span::before{content:"";display:inline-block;width:11px;height:11px;background:var(--c);margin-inline-end:5px;border-radius:2px}
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));z-index:2}
+nav button{flex:1;max-width:140px;background:none;padding:6px 1px;font-size:14px}.yr{margin:14px 0}.yr .bar{height:14px}.yr .bar i{background:var(--c);width:var(--n);margin-inline-start:var(--s)}nav [aria-selected=true]{background:var(--deep);color:#fff;font-weight:700}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:12px 0}.row>:first-child{flex:1}
+.sp{flex:none;width:48px;padding:0}.sp svg{width:22px;vertical-align:middle;fill:currentColor}
+.bar{height:8px;background:var(--soft);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--hot)}
+.card{background:var(--soft);border-radius:12px;padding:20px 16px;margin:16px 0}
+.q{font-size:28px;line-height:1.35;font-weight:700;text-align:center;margin:14px 0}
+.op{display:grid;gap:8px}.op button{background:var(--bg);border:1px solid var(--line);min-height:52px;font-size:17px}
+.op .ok{background:#a8e08b;color:#0a2c30;border-color:#5da83a}.op .no{background:#ffb3a0;color:#3b0d00;border-color:#d8512e}
+label{display:block;margin:14px 0 4px;font-weight:500}
+input,select,textarea{width:100%;min-height:48px;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.ck{display:flex;gap:10px;align-items:center;font-weight:400;min-height:44px;margin:6px 0}.ck input{width:24px;min-height:24px;flex:none;accent-color:var(--hot)}
+.score{display:flex;align-items:baseline;gap:10px;font-size:20px}.score b{font-size:64px;line-height:1.1}
+dialog{border:0;border-radius:14px;background:var(--bg);color:var(--ink);width:min(560px,calc(100vw - 24px));max-height:88vh;padding:20px;overflow:auto}dialog::backdrop{background:#001a1dcc}
+dialog ul,main ul{padding-inline-start:20px;margin:8px 0}li{margin:6px 0}
+.two{display:flex;gap:8px;margin-top:12px}.two>*{flex:1}
+.warn{border:2px solid var(--hot);border-radius:12px;padding:12px 16px;margin:16px 0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:8px;background:var(--hot);color:#2b0c00;font-weight:700;text-decoration:none;text-align:center}button:disabled{opacity:.6}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer;min-height:36px;font-weight:500}
+</style></head><body>
+<section id="p0">
+<header><div class="w"><h1>الطريق إلى ألمانيا</h1><p id="sum"></p>
+<button data-tab="4" style="background:#0c5c63;margin-top:8px">ما هي الفكرة، وكيف تنجح؟</button><div class="pt" id="pt"></div><div class="key" id="key"></div></div></header>
+<main class="w"><h2 id="nh"></h2><p id="nt"></p><button class="go" id="nb">افتح هذه الخطوة</button>
+<h2>طريقان إلى ألمانيا</h2>
+<div class="row"><div><h3>مع عقد عمل</h3><p>تبحث عن وظيفة من سوريا ثم تطلب تأشيرة عمل أو البطاقة الزرقاء. لا تحتاج إلى حساب بنكي مغلق.</p></div></div>
+<div class="row"><div><h3>بدون عقد عمل</h3><p>بطاقة الفرصة <span lang="de">Chancenkarte</span> تعطيك حتى سنة للبحث داخل ألمانيا، مع عمل 20 ساعة في الأسبوع. تحتاج إلى 1,091 يورو عن كل شهر (رقم 2026).</p></div></div>
+<h2>احفظ تقدّمك</h2><p>تقدّمك محفوظ في هذا الهاتف فقط. انسخ الرمز وأرسله لنفسك كنسخة احتياطية.</p>
+<div class="two"><button id="ex">انسخ رمز الحفظ</button><button id="im">استرجع من رمز</button></div>
+<div id="io" hidden><label for="code">رمز الحفظ</label><textarea id="code" rows="3" dir="ltr"></textarea><button id="imgo" hidden>استرجع الآن</button></div><p id="iom" role="status"></p>
+<p class="dim">راجعنا المعلومات في 30 كانون الأول 2026. القوانين والمبالغ تتغيّر، فتأكّد من الموقع الرسمي قبل أن تدفع أو تسافر.</p></main></section>
+
+<section id="p1" hidden><header><div class="w"><h1>الألمانية</h1><p id="ds"></p></div></header><main class="w">
+<div id="home"><div class="card"><h3>تدريب اليوم</h3><p id="due"></p><button class="go" id="start">ابدأ التدريب</button></div>
+<h2>الدروس</h2><p class="dim">اقرأ الدرس واستمع إليه، ثم تدرّب. الكلمة التي تخطئ فيها تعود إليك أسرع.</p><div id="ls"></div>
+<h2>دورات مجانية كاملة</h2><p>هذا التطبيق بداية ومراجعة يومية، ولا يكفي وحده لاجتياز امتحان A1. أضف إليه دورة كاملة:</p>
+<ul><li><a target="_blank" rel="noopener" href="https://www.dw.com/de/deutsch-lernen/s-2055">دويتشه فيله: تعلّم الألمانية</a></li><li><a target="_blank" rel="noopener" href="https://www.goethe.de/ins/jo/ar/spr/ueb/ele.html">معهد غوته: تمارين مجانية (بالعربية)</a></li><li><a target="_blank" rel="noopener" href="https://www.goethe.de/ins/au/en/spr/prf/ueb/pa1.html">نماذج امتحان غوته A1 وقائمة الكلمات</a></li></ul></div>
+<div id="les" hidden></div><div id="quiz" hidden></div></main></section>
+
+<section id="p2" hidden><header><div class="w"><h1>نقاط بطاقة الفرصة</h1><p>تحتاج إلى 6 نقاط على الأقل إذا لم تكن شهادتك معترفاً بها بالكامل.</p></div></header><main class="w">
+<div class="card" aria-live="polite"><div class="score"><b id="sc">0</b><span>من 6 نقاط</span></div><div class="bar"><i id="sb"></i></div><p id="sm"></p></div>
+<label for="age">العمر</label><select id="age"><option value="">اختر</option><option value="2">35 سنة أو أقل</option><option value="1">36 إلى 40 سنة</option><option value="0">أكثر من 40 سنة</option></select>
+<label for="xp">الخبرة المهنية بعد التخرّج، في مجال شهادتك</label><select id="xp"><option value="">اختر</option><option value="0">أقل من سنتين</option><option value="2">سنتان على الأقل خلال آخر 5 سنوات</option><option value="3">5 سنوات على الأقل خلال آخر 7 سنوات</option></select>
+<label for="de">مستوى الألمانية (بشهادة)</label><select id="de"><option value="">اختر</option><option value="n">لا توجد شهادة</option><option value="0">A1</option><option value="1">A2</option><option value="2">B1</option><option value="3">B2 أو أعلى</option></select>
+<label for="en">مستوى الإنجليزية (بشهادة)</label><select id="en"><option value="">اختر</option><option value="n">أقل من B2 أو بلا شهادة</option><option value="0">B2</option><option value="1">C1 أو أعلى</option></select>
+<label class="ck"><input type="checkbox" id="sh" checked>مهنتي كيميائي أو مهندس كيميائي (مهنة مطلوبة، نقطة واحدة)</label>
+<label class="ck"><input type="checkbox" id="pa">حصلت على اعتراف جزئي بشهادتي في ألمانيا (4 نقاط)</label>
+<label class="ck"><input type="checkbox" id="st">أقمت في ألمانيا بشكل قانوني 6 أشهر متواصلة خلال آخر 5 سنوات (نقطة واحدة)</label>
+<label class="ck"><input type="checkbox" id="pr">زوجتي تستوفي شروط بطاقة الفرصة أيضاً (نقطة واحدة)</label>
+<p class="dim">المصدر: <a target="_blank" rel="noopener" href="https://www.make-it-in-germany.com/en/visa-residence/opportunity-card/job-search?tstamp=1761742934">Make it in Germany</a>. النتيجة تقدير، والقرار للسفارة.</p></main></section>
+
+<section id="p3" hidden><header><div class="w"><h1>الوظائف</h1><p id="js"></p></div></header><main class="w">
+<h2>وظائف متاحة</h2><p class="dim" id="src" role="status"></p>
+<label for="jq">ابحث بالمدينة أو الشركة أو الكلمة</label><input id="jq" type="search" placeholder="HPLC, Hamburg, Labor">
+<label for="jk">نوع الوظيفة</label><select id="jk"><option value="">كل الأنواع</option><option>كيميائي</option><option>مختبر</option><option>مراقبة الجودة</option><option>إنتاج</option><option>هندسة كيميائية</option></select>
+<div id="av"></div><button id="more" style="width:100%;margin-top:12px">اعرض المزيد</button>
+<h2>طلباتي</h2><div id="jl"></div>
+<details><summary>أضف وظيفة وجدتها في مكان آخر</summary><form id="jf"><label for="co">الشركة</label><input id="co" required maxlength="80"><label for="ro">الوظيفة</label><input id="ro" maxlength="80"><div class="two"><button class="go">أضف</button></div></form></details>
+<details><summary>مواقع أخرى للبحث</summary><ul><li><a target="_blank" rel="noopener" href="https://www.make-it-in-germany.com/en/working-in-germany/job-listings">Make it in Germany</a>، الموقع الرسمي</li><li><a target="_blank" rel="noopener" href="https://englishjobs.de/jobs/chemistry">Englishjobs.de</a>، وظائف كيمياء بالإنجليزية</li><li><a target="_blank" rel="noopener" href="https://en.gdch.de/education-career/job-market/current-offers.html">GDCh</a>، جمعية الكيميائيين الألمان</li></ul>
+<p>كلمات البحث: <span lang="de">Chemiker, Laborant, Qualitätskontrolle, QC Analyst, HPLC</span></p></details>
+<h2>أسئلة المقابلة</h2><div id="iv"></div>
+<div class="warn"><h3>احذر المحتالين</h3><ul><li>لا تدفع مقابل عقد عمل أو تأشيرة «مضمونة».</li><li>تأكّد أن البريد الإلكتروني من نطاق الشركة نفسها.</li><li>لا ترسل صورة جوازك قبل مقابلة حقيقية والتحقّق من الشركة.</li></ul></div></main></section>
+
+<section id="p4" hidden><header><div class="w"><h1>الفكرة</h1><p>الهدف وظيفة في ألمانيا بشهادتك في الكيمياء، بطريق قانوني وخطوات واضحة.</p></div></header><main class="w">
+<h2>ما هي الفكرة؟</h2><p>العمل في سوريا صعب، وألمانيا تبحث عن كيميائيين. بينك وبين الوظيفة أربعة أشياء: أوراق صحيحة، لغة كافية، صاحب عمل يقتنع بك، وتأشيرة. هذا التطبيق يقسم الأربعة إلى خطوات صغيرة، ويقول لك كل يوم ما هو التالي.</p>
+<h2>كيف تستعمل التطبيق؟</h2>
+<div class="row"><div><h3>الطريق</h3><p>20 خطوة بالترتيب. افتح المربّع، نفّذ، ثم ضع علامة «تم».</p></div><button data-tab="0">افتح</button></div>
+<div class="row"><div><h3>الألمانية</h3><p>تدريب قصير كل يوم. الكلمات الصعبة تعود إليك أكثر.</p></div><button data-tab="1">افتح</button></div>
+<div class="row"><div><h3>النقاط</h3><p>تعرف هل تكفي نقاطك لبطاقة الفرصة وماذا ينقصك.</p></div><button data-tab="2">افتح</button></div>
+<div class="row"><div><h3>الوظائف</h3><p>ترى وظائف حقيقية، وتسجّل طلباتك، وتتدرّب على أسئلة المقابلة.</p></div><button data-tab="3">افتح</button></div>
+<h2>لماذا يمكن أن تنجح؟</h2><ul>
+<li><b>مهنتك مطلوبة.</b> الكيميائي ومهندس الكيمياء موجودان في <a target="_blank" rel="noopener" href="https://make-it-in-germany.com/pdf-mangelberufe-en">قائمة المهن المطلوبة في ألمانيا</a>.</li>
+<li><b>هناك طريقان وليس طريق واحد.</b> عقد عمل من سوريا، أو بطاقة الفرصة للبحث داخل ألمانيا. إذا تعثّر الأول يبقى الثاني.</li>
+<li><b>6 نقاط هدف ممكن.</b> مثال: عمر 35 أو أقل (2)، وخبرة سنتين (2)، ومهنة مطلوبة (1)، وألمانية A2 (1).</li>
+<li><b>أهم الأشياء بيدك.</b> اللغة والأوراق وعدد الطلبات تتحسّن كل أسبوع بعملك أنت.</li></ul>
+<h2>خطة سنة واحدة</h2><p class="dim">هذا تقدير لمن يدرس نحو ساعة كل يوم. قد تكون أسرع أو أبطأ.</p><div id="yr"></div>
+<h2>ما الذي قد يوقفك، وما الحل؟</h2>
+<details open><summary>الشركات لا تردّ</summary><p>هذا يحدث لأغلب الناس. قدّم على 10 وظائف كل أسبوع، وعدّل السيرة لكل وظيفة. بعد 30 طلباً بلا مقابلة، غيّر السيرة أو نوع الوظيفة.</p></details>
+<details open><summary>المال لبطاقة الفرصة</summary><p>تحتاج إلى نحو 13,100 يورو لسنة. إذا لم يتوفّر المبلغ، ركّز على طريق عقد العمل، فهو لا يحتاج إلى حساب مغلق.</p></details>
+<details open><summary>الشهادة غير موجودة في anabin</summary><p>اطلب تقييم الشهادة من ZAB. ابدأ مبكراً، فالمدة غالباً 3 أشهر.</p></details>
+<details open><summary>موعد السفارة خارج سوريا</summary><p>التقديم في بيروت أو عمّان أو أربيل. احسب تكلفة السفر، وتأكّد من شروط الدخول قبل الموعد.</p></details>
+<h2>قاعدة كل أسبوع</h2><ul><li>ألمانية كل يوم، ولو نصف ساعة.</li><li>10 طلبات عمل عندما تصبح السيرة جاهزة.</li><li>خطوة واحدة على الأقل في الأوراق.</li><li>كل يوم جمعة، أخبر شخصاً تثق به بما أنجزت.</li></ul>
+<div class="warn"><h3>بصراحة</h3><p>لا أحد يستطيع أن يضمن وظيفة أو تأشيرة. لكن كل خطوة هنا تزيد فرصتك، واللغة والسيرة تنفعانك في بلد آخر أيضاً.</p></div>
+<button class="go" data-tab="0">ابدأ بالخطوة التالية</button><p></p></main></section>
+
+<nav role="tablist" id="nav"></nav><dialog id="dg" aria-labelledby="dgt"></dialog>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const D=s=>`<span lang="de">${E(s)}</span>`;
+const PH=[['الأوراق','#ffd35c'],['اللغة','#8fd8f0'],['العمل','#ffa98f'],['التأشيرة','#c9b6f5'],['الوصول','#a8e08b']];
+const AA='https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/38-wo-beantragen-syrer-606612',BE='https://beirut.diplo.de/lb-de/service/05-visaeinreise/2543258-2543258?isLocal=false&isPreview=false';
+// [id, symbol, German, Arabic, phase, points, link, link label]
+const S=[
+['pass','Pa','Pass','جواز السفر',0,['تأكّد من تاريخ الانتهاء وجدّده مبكراً.','يجب أن تبقى فيه صفحتان فارغتان على الأقل وأن يكون موقّعاً.']],
+['docs','Ur','Urkunden','الشهادات',0,['اجمع شهادة التخرّج وكشف العلامات وشهادات الخبرة.','اطلب من كل جهة عمل ورقة فيها المهام وتاريخ البداية والنهاية.','صوّر كل ورقة بوضوح. حجم كل ملف في طلب التأشيرة يجب أن يكون أقل من 1 ميغابايت.']],
+['mofa','Be','Beglaubigung','التصديق',0,['صدّق الشهادات من وزارة الخارجية السورية.','اسأل الجامعة أولاً عن التصديقات المطلوبة قبل الخارجية.']],
+['anabin','An','anabin','فحص الشهادة',0,['ابحث عن جامعتك في قاعدة anabin. المطلوب تصنيف H+.','إذا كان التصنيف H+/- فيجب أن تكون شهادتك مذكورة تحت الجامعة نفسها.','ابحث عن شهادتك. المطلوب «entspricht» أو «gleichwertig».','اطبع النتيجة، فهي جزء من ملف التأشيرة.'],'https://www.make-it-in-germany.com/en/visa-recognition/recognition/evaluation-academic-degrees','شرح البحث خطوة بخطوة'],
+['zab','Ze','Zeugnisbewertung','تقييم الشهادة',0,['تحتاج إليه فقط إذا لم تجد الجامعة أو الشهادة في anabin.','الرسوم 208 يورو، والمدة غالباً 3 أشهر.','مع عقد عمل للبطاقة الزرقاء تكون المدة عادةً أسبوعين.','إذا كانت نتيجة anabin كافية، ضع علامة «تم» وانتقل إلى التالي.'],'https://www.bayernportal.de/dokumente/leistung/1505410850312?locale=en','الرسوم والمدة'],
+['trans','Üb','Übersetzung','الترجمة',0,['ترجم الأوراق إلى الألمانية عند مترجم محلّف.','قدّم الترجمة مع الأصل دائماً.','انتظر نتيجة anabin قبل أن تدفع ثمن ترجمة كل شيء.']],
+['a1','A1','Deutsch A1','ألمانية A1',1,['ادرس كل يوم ولو 30 دقيقة، وابدأ من تبويب «الألمانية».','A1 هو الحد الأدنى لبطاقة الفرصة إذا لم تكن لديك إنجليزية B2.','تابع دورة كاملة مجانية إلى جانب هذا التطبيق.']],
+['a2','A2','Deutsch A2','ألمانية A2',1,['A2 يعطيك نقطة، وB1 نقطتين، وB2 ثلاث نقاط.','في المختبر يطلب كثير من أصحاب العمل B1 أو B2، فلا تتوقف عند A1.']],
+['exam','Pr','Prüfung','امتحان اللغة',1,['معهد غوته في دمشق مغلق حسب موقعه. الامتحانات في بيروت وعمّان وأربيل.','اسأل عن المواعيد وشروط الدخول إلى البلد قبل أن تدفع رسوم الامتحان.','حلّ نموذجاً كاملاً في البيت قبل أن تحجز.'],'https://www.goethe.de/ins/sy/de/index.html','معهد غوته، سوريا'],
+['eng','En','Englisch','الإنجليزية',1,['إنجليزية B2 تكفي كشرط لغة لبطاقة الفرصة بدل الألمانية.','C1 يعطيك نقطة إضافية.','تحتاج إلى شهادة معترف بها مثل IELTS أو TOEFL.']],
+['cv','Cv','Lebenslauf','السيرة الذاتية',2,['صفحة أو صفحتان، والأحدث أولاً.','اكتب الأجهزة والطرق التي استعملتها فعلاً، مثل HPLC أو المعايرة.','لا تترك فراغات زمنية بلا تفسير.']],
+['apply','Bw','Bewerbung','التقديم',2,['قدّم على 10 وظائف كل أسبوع، وعدّل السيرة لكل وظيفة.','سجّل كل طلب في تبويب «الوظائف».','ابحث أيضاً في مراقبة الجودة والأدوية والأغذية والمياه.']],
+['interview','Vo','Vorstellungsgespräch','المقابلة',2,['تدرّب على الأسئلة الموجودة في تبويب «الوظائف» بصوت عالٍ.','جهّز مثالين من عملك أو من مختبر الجامعة.','جرّب الإنترنت والكاميرا قبل الموعد.']],
+['contract','Ve','Vertrag','عقد العمل',2,['اقرأ الراتب وعدد الساعات والمدة قبل التوقيع.','للبطاقة الزرقاء في مهنة مطلوبة: 48,108.60 يورو على الأقل في السنة من 1 كانون الثاني 2027، ومدة العقد 6 أشهر على الأقل.','اطلب من صاحب العمل ورقة «Erklärung zum Beschäftigungsverhältnis».','إذا اخترت بطاقة الفرصة فلا تحتاج إلى عقد. ضع علامة «تم» وتابع.']],
+['route','We','Weg','اختيار الطريق',3,['لديك عقد: تأشيرة عمل أو البطاقة الزرقاء.','ليس لديك عقد: بطاقة الفرصة. احسب نقاطك في تبويب «النقاط».']],
+['money','Ge','Geld','المال',3,['لبطاقة الفرصة: 1,091 يورو عن كل شهر، أي نحو 13,100 يورو لسنة (رقم 2026، فتأكّد من رقم 2027).','المبلغ يوضع في حساب مغلق Sperrkonto، أو يقدّم شخص تعهّداً رسمياً Verpflichtungserklärung.','رسوم التأشيرة 75 يورو.','مع عقد عمل كامل لا تحتاج إلى الحساب المغلق.']],
+['online','On','Online-Antrag','الطلب الإلكتروني',3,['قدّم الطلب عبر بوابة الخارجية الألمانية.','المقيم في سوريا يقدّم في بيروت أو عمّان أو أربيل.','إذا اخترت بيروت، فاختر «Libanon» كبلد الإقامة في البوابة.','اختر الفئة الصحيحة، لأن الطلب في فئة خاطئة يُحذف.'],AA,'أين يقدّم المقيمون في سوريا'],
+['appt','Te','Termin','موعد السفارة',3,['خذ الجواز والأصول والترجمات وصورة بيومترية 35×45 مم.','في بيروت تُدفع الرسوم نقداً بالدولار.','لبنان يعطي إذن دخول 48 ساعة لموعد السفارة. احمل إثبات الموعد مكتوباً وإيصال الدفع.','المعالجة تصل إلى 8 أسابيع بعد الفحص الأولي، وقد تطول.'],BE,'متطلبات السفارة في بيروت'],
+['anm','Am','Anmeldung','تسجيل السكن',4,['سجّل عنوانك خلال أسبوعين من الانتقال إلى السكن.','تحتاج إلى ورقة من صاحب البيت.','بعد التسجيل تحصل على الرقم الضريبي.'],'https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/ErsteSchritte/ersteschritte-node.html','الخطوات الأولى (BAMF)'],
+['abh','Au','Ausländerbehörde','الإقامة والتأمين',4,['اذهب إلى دائرة الأجانب لتطلب بطاقة الإقامة قبل انتهاء التأشيرة.','التأمين الصحي إلزامي.','افتح حساباً بنكياً للراتب والإيجار.']]];
+const L=[
+['التحية والتعارف','الفعل يأتي دائماً في المكان الثاني: Ich heiße Karim.',['Guten Morgen|صباح الخير','Guten Tag|نهارك سعيد','Auf Wiedersehen|إلى اللقاء','Danke|شكراً','Bitte|من فضلك / عفواً','Entschuldigung|عذراً','Wie heißen Sie?|ما اسمك؟ (رسمي)','Ich heiße ...|اسمي ...','Wie geht es Ihnen?|كيف حالك؟ (رسمي)','Mir geht es gut|أنا بخير','Freut mich|تشرّفت بك','Ich verstehe nicht|لا أفهم']],
+['الحديث عن نفسك','sein (يكون): ich bin، du bist، er ist، wir sind، Sie sind.',['Ich komme aus Syrien|أنا من سوريا','Ich wohne in ...|أسكن في ...','Ich bin Chemiker|أنا كيميائي','Ich spreche Arabisch|أتكلّم العربية','Ich lerne Deutsch|أتعلّم الألمانية','Wie alt sind Sie?|كم عمرك؟','ledig|أعزب','verheiratet|متزوّج','der Beruf|المهنة','das Studium|الدراسة الجامعية','die Universität|الجامعة','die Erfahrung|الخبرة']],
+['الأرقام','الآحاد قبل العشرات: 21 هي einundzwanzig، أي «واحد وعشرون» كما في العربية.',['eins|1','zwei|2','drei|3','vier|4','fünf|5','sechs|6','sieben|7','acht|8','neun|9','zehn|10','zwanzig|20','einundzwanzig|21','hundert|100','tausend|1000']],
+['الوقت والأيام','مع الأيام نستعمل am، ومع الساعة um: am Montag um 9 Uhr.',['der Montag|الاثنين','der Dienstag|الثلاثاء','der Mittwoch|الأربعاء','der Donnerstag|الخميس','der Freitag|الجمعة','der Samstag|السبت','der Sonntag|الأحد','heute|اليوم','morgen|غداً','gestern|أمس','Wie spät ist es?|كم الساعة؟','die Woche|الأسبوع','der Monat|الشهر','das Jahr|السنة']],
+['الأكل والتسوّق','لكل اسم أداة: der مذكر، die مؤنث، das محايد. احفظ الاسم مع أداته.',['das Brot|الخبز','das Wasser|الماء','das Fleisch|اللحم','das Gemüse|الخضار','das Obst|الفاكهة','der Reis|الأرز','Was kostet das?|كم ثمن هذا؟','Ich möchte ...|أريد ... (بأدب)','Haben Sie ...?|هل لديكم ...؟','teuer|غالٍ','billig|رخيص','die Rechnung|الفاتورة']],
+['المدينة والمواصلات','للسؤال: Wo أين، Wohin إلى أين، Woher من أين.',['der Bahnhof|محطة القطار','der Flughafen|المطار','der Zug|القطار','die Fahrkarte|التذكرة','Wo ist ...?|أين ...؟','links|يسار','rechts|يمين','geradeaus|إلى الأمام','die Straße|الشارع','die Haltestelle|موقف الباص','Wann fährt der Zug?|متى ينطلق القطار؟','Ich brauche Hilfe|أحتاج إلى مساعدة']],
+['السكن','النفي: nicht مع الفعل والصفة، وkein مع الاسم: Ich habe keine Wohnung.',['die Wohnung|الشقّة','das Zimmer|الغرفة','die Miete|الإيجار','der Vermieter|صاحب البيت (المؤجّر)','die Kaution|التأمين (مبلغ الضمان)','der Mietvertrag|عقد الإيجار','die Küche|المطبخ','das Bad|الحمّام','der Schlüssel|المفتاح','die Adresse|العنوان','möbliert|مفروش','die Heizung|التدفئة']],
+['الدوائر والتأشيرة','müssen (يجب) يدفع الفعل الثاني إلى آخر الجملة: Ich muss den Antrag ausfüllen.',['der Antrag|الطلب','das Formular|الاستمارة','ausfüllen|يملأ (استمارة)','der Reisepass|جواز السفر','die Botschaft|السفارة','der Termin|الموعد','die Unterschrift|التوقيع','die Gebühr|الرسوم','der Aufenthaltstitel|تصريح الإقامة','die Anmeldung|تسجيل السكن','Ich habe einen Termin|لديّ موعد','Welche Unterlagen brauche ich?|ما الأوراق التي أحتاجها؟']],
+['الصحة','Ich habe + عضو + schmerzen: Ich habe Kopfschmerzen.',['der Arzt|الطبيب','die Apotheke|الصيدلية','das Krankenhaus|المستشفى','die Krankenversicherung|التأمين الصحي','Ich bin krank|أنا مريض','Ich habe Schmerzen|عندي ألم','das Fieber|الحمّى','das Medikament|الدواء','der Notfall|الحالة الطارئة','die Krankmeldung|الإجازة المرضية']],
+['في المختبر','كلمات كثيرة مركّبة: Labor + Mantel = der Labormantel. الأداة تتبع آخر كلمة.',['das Labor|المختبر','die Probe|العيّنة','die Lösung|المحلول','die Säure|الحمض','die Base|القاعدة','das Becherglas|الكأس الزجاجي (بيشر)','der Messkolben|الدورق الحجمي','die Pipette|الماصّة','die Waage|الميزان','die Messung|القياس','das Ergebnis|النتيجة','der Versuch|التجربة','der Stoff|المادة','die Konzentration|التركيز']],
+['السلامة في المختبر','الأمر الرسمي: الفعل ثم Sie: Tragen Sie eine Schutzbrille!',['die Schutzbrille|نظّارة الحماية','die Handschuhe|القفّازات','der Labormantel|معطف المختبر','der Abzug|ساحبة الغازات','giftig|سام','ätzend|أكّال','brennbar|قابل للاشتعال','Vorsicht!|انتبه!','der Feuerlöscher|مطفأة الحريق','der Notausgang|مخرج الطوارئ','die Augendusche|مغسلة العيون','das Sicherheitsdatenblatt|صحيفة بيانات السلامة']],
+['العمل والمقابلة','الماضي: haben + الفعل في آخر الجملة: Ich habe in einem Labor gearbeitet.',['die Stelle|الوظيفة','die Bewerbung|طلب التوظيف','der Lebenslauf|السيرة الذاتية','das Zeugnis|الشهادة','das Gehalt|الراتب','der Arbeitsvertrag|عقد العمل','der Arbeitgeber|صاحب العمل','die Qualitätskontrolle|مراقبة الجودة','Ich habe Erfahrung mit ...|لديّ خبرة في ...','Wann kann ich anfangen?|متى أستطيع أن أبدأ؟','Ich arbeite gern im Team|أحب العمل ضمن فريق','Können Sie das bitte wiederholen?|هل يمكنك أن تعيد ذلك من فضلك؟']]];
+const IV=[['Erzählen Sie etwas über sich.','حدّثنا عن نفسك.','Ich komme aus Syrien und bin Chemiker. Ich habe an der Universität ... studiert.','أنا من سوريا وأعمل كيميائياً. درست في جامعة ...'],['Welche Erfahrung haben Sie im Labor?','ما خبرتك في المختبر؟','Ich habe Proben vorbereitet und Messungen durchgeführt.','حضّرت عيّنات وأجريت قياسات.'],['Warum möchten Sie bei uns arbeiten?','لماذا تريد العمل عندنا؟','Ich interessiere mich für Ihre Produkte und möchte im Labor arbeiten.','تهمّني منتجاتكم وأريد العمل في المختبر.'],['Wie gut ist Ihr Deutsch?','ما مستوى لغتك الألمانية؟','Ich lerne jeden Tag Deutsch. Mein Niveau ist A2.','أتعلّم الألمانية كل يوم. مستواي A2.'],['Wann können Sie anfangen?','متى يمكنك أن تبدأ؟','Ich brauche ein Visum. Danach kann ich sofort anfangen.','أحتاج إلى تأشيرة، وبعدها أستطيع أن أبدأ فوراً.']];
+// Jobs checked by hand on 2026-12-30. Shown until the live feed answers.
+const SNAP=[{"t": "Chemiker, Pharmazeutische Analytik", "c": "A&M STABTEST", "o": "Bergheim", "d": "2026-12-22", "k": "كيميائي", "p": "45,000 إلى 65,000 يورو في السنة", "n": ["ماجستير كيمياء أو كيمياء أغذية أو ما يعادله", "الخبرة في HPLC مفيدة وليست شرطاً", "إنجليزية جيدة جداً. الإعلان لا يذكر مستوى الألمانية", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/chemiker-2243227db9955d10/"},
+ {"t": "Laborwissenschaftler, Analytik und Validierung", "c": "A&M STABTEST", "o": "Bergheim", "d": "2026-12-18", "k": "كيميائي", "p": "45,000 إلى 60,000 يورو في السنة", "n": ["ماجستير كيمياء أو هندسة كيميائية أو ما يعادله", "الخبرة في HPLC أو CE مفيدة وليست شرطاً", "إنجليزية جيدة جداً. الإعلان لا يذكر مستوى الألمانية", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/chemielaborant-976891451339049d/"},
+ {"t": "Chemielaborant, Analytik", "c": "A&M STABTEST", "o": "Bergheim", "d": "2026-12-21", "k": "مختبر", "p": "45,000 إلى 65,000 يورو في السنة", "n": ["بكالوريوس علوم أو هندسة، أو تدريب مهني في المختبر", "يقبلون المبتدئين", "ألمانية وإنجليزية جيدتان", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/chemielaborant-ad22f2f836aacc06/"},
+ {"t": "Lab Analyst, HPLC/CE", "c": "ProtaGene", "o": "Dortmund", "d": "2026-12-22", "k": "مختبر", "p": "", "n": ["بكالوريوس كيمياء أو كيمياء حيوية، أو تدريب مهني", "يقبلون المبتدئين", "ألمانية جيدة جداً وإنجليزية جيدة", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/bta-60416568184885b7/"},
+ {"t": "CTA/PTA, R&D and Quality Control", "c": "Novaliq", "o": "Heidelberg", "d": "2026-12-16", "k": "مراقبة الجودة", "p": "", "n": ["بكالوريوس علوم أو تدريب مهني", "خبرة عدة سنوات في مختبر تحليلي أو دوائي", "الطلب يُكتب بالإنجليزية. الإعلان لا يذكر مستوى الألمانية", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/cta-2e7f0909c4003fa6/"},
+ {"t": "Chemielaborant Qualitätskontrolle, HPLC/GC", "c": "LTS Lohmann", "o": "Andernach", "d": "2026-12-27", "k": "مراقبة الجودة", "p": "", "n": ["تدريب مهني في المختبر أو تعليم علمي مشابه", "الخبرة في HPLC أو GC ميزة", "ألمانية جيدة جداً وإنجليزية جيدة", "عقد دائم أو مؤقت لسنتين"], "u": "https://jobs.chemieproduktion-online.de/job/detail/chemielaborant-qualitaetskontrolle-m-w-d-gmp-analytik-hplc-gc.2081150755.html"},
+ {"t": "Team Lead QC Systems", "c": "AMW", "o": "Warngau", "d": "2026-12-26", "k": "مراقبة الجودة", "p": "64,000 إلى 89,000 يورو في السنة", "n": ["شهادة علمية مع 3 سنوات خبرة على الأقل في مراقبة الجودة", "خبرة في قيادة فريق", "ألمانية وإنجليزية جيدتان جداً", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/chemielaborant-91f53d1894703298/"},
+ {"t": "CTA oder Chemielaborant, Umweltanalytik", "c": "Fraunhofer ITEM", "o": "Hannover", "d": "2026-12-25", "k": "مختبر", "p": "3,658 إلى 4,979 يورو في الشهر", "n": ["تدريب مهني كفنّي مختبر. اسألهم إن كانت شهادتك مقبولة", "خبرة في LC-MS/MS أو GC-MS", "ألمانية جيدة جداً وإنجليزية جيدة", "سنتان في البداية، والهدف عمل طويل"], "u": "https://www.jobvector.de/job/cta-7e81dd86a2f70d7e/"},
+ {"t": "Chemielaborant, Applikationslabor", "c": "Microtrac Retsch", "o": "Haan", "d": "2026-12-22", "k": "مختبر", "p": "", "n": ["تدريب مهني أو مؤهّل مشابه", "بعض الخبرة العملية في المختبر", "ألمانية وإنجليزية جيدتان", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/chemielaborant-d3f6d8a23d01d1f3/"},
+ {"t": "Mitarbeiter Qualitätskontrolle", "c": "Phyton Biotech", "o": "Ahrensburg", "d": "2026-12-23", "k": "مراقبة الجودة", "p": "45,000 إلى 55,000 يورو في السنة", "n": ["تدريب مهني أو مؤهّل مشابه", "يفضّلون خبرة عدة سنوات في التحاليل", "ألمانية جيدة جداً", "عقد مؤقت حتى نحو حزيران 2029"], "u": "https://www.jobvector.de/job/chemielaborant-056493f40ba151ea/"},
+ {"t": "Laborant, Boden und Pflanzen", "c": "BfUL Sachsen", "o": "Nossen", "d": "2026-12-28", "k": "مختبر", "p": "3,186 إلى 3,863 يورو في الشهر", "n": ["تدريب مهني كفنّي مختبر. اسألهم إن كانت شهادتك مقبولة", "خبرة في أجهزة مثل Kjeldahl أو ICP-OES", "آخر موعد للتقديم: 10 كانون الثاني 2027", "عقد دائم"], "u": "https://www.jobvector.de/job/chemielaborant-9ec98d7ca5c5881b/"},
+ {"t": "Lab & Sample Management", "c": "ProtaGene", "o": "Heilbronn", "d": "2026-12-21", "k": "مختبر", "p": "", "n": ["التدريب المهني ميزة وليس شرطاً", "العمل: استلام العيّنات والمخزون ونظام LIMS", "ألمانية بطلاقة وإنجليزية جيدة", "عقد دائم، دوام كامل"], "u": "https://www.jobvector.de/job/bta-057c1f2cab3f241c/"}];
+const FEED='https://eslamalmlah.github.io/tariq-almanya/jobs.json'; // hourly job list
+const ST=['سأقدّم','أرسلته','ردّوا','مقابلة','عرض عمل','رفض'];
+const W=[];L.forEach((l,li)=>l[2].forEach(x=>{const[d,a]=x.split('|');W.push({d,a,li})}));
+const KEY='tariq1',blank={done:{},w:{},days:[],pts:{},jobs:[],v:2};let s={...blank},cur=0,mem=false;
+const load=o=>{s={...blank,...o,v:2};if(!o.v)s.jobs=s.jobs.map(j=>({...j,s:j.s+1}))};
+try{const r=localStorage.getItem(KEY);if(r)load(JSON.parse(r))}catch{mem=true}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{mem=true;$('iom').textContent='هذا المتصفّح لا يحفظ التقدّم. انسخ رمز الحفظ قبل أن تغلق الصفحة.'}};
+const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const TTS='speechSynthesis'in window;let vs=[];
+if(TTS){const g=()=>vs=speechSynthesis.getVoices();g();speechSynthesis.addEventListener?.('voiceschanged',g)}
+const say=t=>{if(!TTS)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/\.\.\./g,''));u.lang='de-DE';u.rate=.85;const v=vs.find(v=>/^de/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)};
+const SP=t=>TTS?`<button class="sp" data-say="${E(t)}" aria-label="استمع"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9zm12-1v8a4 4 0 0 0 0-8zm0-5v2a7 7 0 0 1 0 14v2a9 9 0 0 0 0-18z"/></svg></button>`:'';
+const road=()=>{const n=S.filter(x=>s.done[x[0]]).length,nx=S.find(x=>!s.done[x[0]]);
+$('sum').textContent=n?`أنجزت ${n} من ${S.length} خطوة`:'20 خطوة، من جواز السفر إلى أول يوم في ألمانيا. اضغط على أي مربّع.';
+$('pt').innerHTML=S.map((x,i)=>`<button data-step="${i}" style="--c:${PH[x[4]][1]}" class="${s.done[x[0]]?'done':x===nx?'next':''}" aria-label="${i+1}. ${E(x[3])}${s.done[x[0]]?'، تم':''}"><i>${i+1}</i><b lang="de">${x[1]}</b><span>${E(x[3])}</span></button>`).join('');
+$('key').innerHTML=PH.map(p=>`<span style="--c:${p[1]}">${p[0]}</span>`).join('');
+$('nh').textContent=nx?'خطوتك التالية: '+nx[3]:'أنجزت كل الخطوات. مبروك!';$('nt').textContent=nx?nx[5][0]:'';$('nb').hidden=!nx;$('nb').dataset.step=S.indexOf(nx)};
+const step=i=>{const x=S[i],d=s.done[x[0]];$('dg').innerHTML=`<h2 id="dgt" style="margin-top:0">${E(x[3])} <small lang="de">${E(x[2])}</small></h2><ul>${x[5].map(t=>`<li>${E(t)}</li>`).join('')}</ul>${x[6]?`<p><a target="_blank" rel="noopener" href="${E(x[6])}">${E(x[7])}</a></p>`:''}<div class="two"><button class="go" data-done="${x[0]}">${d?'ألغِ علامة «تم»':'تم'}</button><button data-x>أغلق</button></div>`;if(!$('dg').open)$('dg').showModal()};
+const due=()=>W.filter(w=>s.w[w.d]&&s.w[w.d][1]<=day()),fresh=()=>W.filter(w=>!s.w[w.d]);
+const german=()=>{const k=W.filter(w=>(s.w[w.d]||[0])[0]>=3).length;
+$('ds').textContent=`تعرف جيداً ${k} من ${W.length} كلمة وجملة. أيام التدريب: ${s.days.length}`;
+const a=due().length,b=Math.min(8,fresh().length);$('due').textContent=a+b?`${a} للمراجعة و${b} جديدة`:'لا شيء للمراجعة اليوم. عد غداً، أو تدرّب على درس.';$('start').hidden=!(a+b);
+$('ls').innerHTML=L.map((l,i)=>{const w=W.filter(w=>w.li===i),p=Math.round(100*w.reduce((t,w)=>t+Math.min(3,(s.w[w.d]||[0])[0]),0)/(3*w.length));return`<div class="row"><div><h3>${i+1}. ${E(l[0])}</h3><div class="bar" role="img" aria-label="${p}%"><i style="width:${p}%"></i></div></div><button data-les="${i}">افتح</button></div>`}).join('')};
+const pane=n=>['home','les','quiz'].forEach(i=>$(i).hidden=i!==n);
+const lesson=i=>{const l=L[i];pane('les');$('les').innerHTML=`<button data-home style="margin-top:16px">رجوع إلى الدروس</button><h2>${E(l[0])}</h2><div class="card"><h3>قاعدة صغيرة</h3><p>${E(l[1])}</p></div>${TTS?'<p class="dim">إذا لم تسمع صوتاً ألمانياً، ثبّت اللغة الألمانية من إعدادات «تحويل النص إلى كلام» في هاتفك.</p>':''}${W.filter(w=>w.li===i).map(w=>`<div class="row"><div><b lang="de">${E(w.d)}</b><br><span class="dim">${E(w.a)}</span></div>${SP(w.d)}</div>`).join('')}<p><button class="go" data-train="${i}">تدرّب على هذا الدرس</button></p>`;scrollTo(0,0)};
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let q=[],tot=0,good=0,ans=null;
+const run=ws=>{q=mix(ws).map(w=>({w,first:true}));tot=q.length;good=0;if(tot){pane('quiz');ask()}};
+const ask=()=>{const c=q[0];ans=null;if(!c){if(!s.days.includes(day()))s.days.push(day());save();german();$('quiz').innerHTML=`<div class="card"><p class="q">${good} من ${tot} من أول محاولة</p><p>${good===tot?'ممتاز. ستعود هذه الكلمات بعد أيام للمراجعة.':'الكلمات التي أخطأت فيها ستعود إليك قريباً.'}</p><button class="go" data-home>تم</button></div>`;return}
+const toAr=(s.w[c.w.d]||[0])[0]%2===0,f=toAr?'a':'d';const o=mix([c.w,...mix(W.filter(w=>w.li===c.w.li&&w!==c.w)).slice(0,3)]);c.o=o;
+$('quiz').innerHTML=`<p class="dim" style="margin-top:16px">بقي ${q.length}</p><div class="bar"><i style="width:${100*(tot-new Set(q.map(x=>x.w)).size)/tot}%"></i></div><div class="card"><p>${toAr?'ما معنى':'كيف تقول بالألمانية'}</p><p class="q" ${toAr?'lang="de"':''}>${E(toAr?c.w.d:c.w.a)}</p>${toAr?`<p style="text-align:center">${SP(c.w.d)}</p>`:''}<div class="op">${o.map((w,i)=>`<button data-op="${i}" ${toAr?'':'lang="de"'}>${E(w[f])}</button>`).join('')}</div><p id="fb" role="status"></p><button class="go" id="nx" data-next hidden>التالي</button></div><button data-home>أنهِ التدريب</button>`};
+const pick=i=>{if(ans!==null)return;ans=i;const c=q[0],ok=c.o[i]===c.w,b=$('quiz').querySelectorAll('[data-op]');b.forEach((e,j)=>{if(c.o[j]===c.w)e.className='ok';else if(j===i)e.className='no'});
+$('fb').innerHTML=(ok?'صحيح. ':'الجواب الصحيح: ')+D(c.w.d)+' = '+E(c.w.a);say(c.w.d);
+const box=(s.w[c.w.d]||[0])[0];if(c.first){const n=ok?Math.min(5,box+1):0;s.w[c.w.d]=[n,day([0,1,3,7,14,30][n])];if(ok)good++}
+q.shift();if(!ok)q.splice(Math.min(3,q.length),0,{w:c.w,first:false});save();$('nx').hidden=false;$('nx').focus()};
+const PF=['age','xp','de','en'],PC=['sh','pa','st','pr'];
+const points=()=>{const v=i=>+$(i).value||0,n=PF.reduce((t,i)=>t+v(i),0)+$('sh').checked+4*$('pa').checked+$('st').checked+$('pr').checked;
+$('sc').textContent=n;$('sb').style.width=Math.min(100,n/6*100)+'%';
+const miss=PF.some(i=>$(i).value===''),lang=/\d/.test($('de').value)||/\d/.test($('en').value),t=[];
+if(miss)t.push('أكمل الاختيارات لترى النتيجة.');else{if(!lang)t.push('ينقصك شرط اللغة: شهادة ألمانية A1 أو إنجليزية B2.');
+if(n>=6)t.push(lang?'لديك نقاط كافية. بقي إثبات الشهادة والمال.':'نقاطك كافية.');else{t.push(`ينقصك ${n===5?'نقطة واحدة':n===4?'نقطتان':6-n+' نقاط'}.`);const g=v('de');if(g<3)t.push(6-n<=3-g?`أسرع طريق غالباً هو اللغة: ألمانية ${['A1','A2','B1','B2'][g+6-n]} تكفي للوصول إلى 6.`:'ارفع مستوى الألمانية، أو اطلب الاعتراف بشهادتك.')}}
+$('sm').textContent=t.join(' ')};
+const jobs=()=>{const wk=s.jobs.filter(j=>j.s>0&&j.t>day(-7)).length;$('js').textContent=`${wk} من 10 طلبات خلال آخر 7 أيام`;
+$('jl').innerHTML=s.jobs.length?s.jobs.map((j,i)=>`<div class="row" style="flex-wrap:wrap"><div style="flex:1 1 150px"><h3>${E(j.c)}</h3><span class="dim">${E(j.r||'')} ${E(j.t)}</span>${j.u?` <a target="_blank" rel="noopener" href="${E(j.u)}">الإعلان</a>`:''}</div><select data-job="${i}" id="job${i}" aria-label="حالة الطلب" style="width:120px">${ST.map((x,k)=>`<option value="${k}" ${k===j.s?'selected':''}>${x}</option>`).join('')}</select><button data-del="${i}">احذف</button></div>`).join(''):'<p class="dim">لم تضف أي طلب بعد. اختر وظيفة من القائمة فوق.</p>'};
+let AV=SNAP,shown=6;
+const url=u=>/^https:\/\//.test(u)?u:'';
+const avail=()=>{const q=$('jq').value.trim().toLowerCase(),k=$('jk').value,l=AV.filter(j=>(!k||j.k===k)&&(!q||[j.t,j.c,j.o,...(j.n||[])].join(' ').toLowerCase().includes(q)));
+$('av').innerHTML=l.slice(0,shown).map(j=>{const has=s.jobs.some(x=>x.u===j.u);return`<details><summary><b lang="de">${E(j.t)}</b><br><span class="dim">${E(j.k)}، ${D(j.c)}، ${D(j.o)}، ${E(j.d)}</span></summary>${j.p?`<p><b>${E(j.p)}</b></p>`:''}${j.n?.length?`<ul>${j.n.map(x=>`<li>${E(x)}</li>`).join('')}</ul>`:''}<div class="two"><button data-want="${AV.indexOf(j)}" ${has?'disabled':''}>${has?'في طلباتك':'احفظ في طلباتي'}</button><a class="btn" target="_blank" rel="noopener" href="${E(url(j.u))}">قدّم على الوظيفة</a></div></details>`}).join('')||'<p>لا توجد نتيجة. جرّب كلمة أقصر أو نوعاً آخر.</p>';
+$('more').hidden=l.length<=shown};
+const src=x=>$('src').textContent=x;
+const live=async()=>{src('12 وظيفة راجعناها في 30 كانون الأول 2026. قد يُغلق بعضها، فقدّم بسرعة.');const f=location.hostname.endsWith('github.io')?'jobs.json':FEED;
+try{const r=await fetch(f,{cache:'no-store'});if(!r.ok)return;const o=await r.json();if(!Array.isArray(o.jobs)||!o.jobs.length)return;AV=o.jobs.filter(j=>j&&j.t&&url(j.u));shown=6;avail();
+const h=Math.max(0,Math.round((Date.now()-Date.parse(o.at))/36e5));src(`${AV.length} وظيفة من موقع وكالة العمل الألمانية. آخر تحديث ${h<1?'قبل أقل من ساعة':h<48?`قبل ${h} ساعة`:`قبل ${Math.round(h/24)} يوماً`}.`)}catch{}};
+const T=['الطريق','الألمانية','النقاط','الوظائف','الفكرة'];
+const tab=i=>{cur=i;T.forEach((_,k)=>$('p'+k).hidden=k!==i);$('nav').innerHTML=T.map((t,k)=>`<button role="tab" aria-selected="${k===i}" data-tab="${k}">${t}</button>`).join('');scrollTo(0,0)};
+const all=()=>{PF.forEach(i=>$(i).value=s.pts[i]??'');PC.forEach(i=>$(i).checked=s.pts[i]??i==='sh');road();german();points();jobs();avail()};
+$('iv').innerHTML=IV.map(x=>`<details><summary>${D(x[0])}<br><span class="dim">${E(x[1])}</span></summary><div class="row"><div>${D(x[2])}<br><span class="dim">${E(x[3])}</span></div>${SP(x[2])}</div></details>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b){if(e.target===$('dg'))$('dg').close();return}const d=b.dataset;
+if(d.say)say(d.say);else if(d.tab)tab(+d.tab);else if(d.step)step(+d.step);else if(d.done){s.done[d.done]?delete s.done[d.done]:s.done[d.done]=day();save();road();$('dg').close()}
+else if('x'in d)$('dg').close();else if(d.les)lesson(+d.les);else if('home'in d){pane('home');german()}else if(d.train)run(W.filter(w=>w.li===+d.train));
+else if(d.op)pick(+d.op);else if('next'in d)ask();else if(d.want){const j=AV[+d.want];s.jobs.unshift({c:j.c,r:j.t,t:day(),s:0,u:j.u});save();jobs();avail()}else if(d.del){s.jobs.splice(+d.del,1);save();jobs();avail()}});
+$('jq').addEventListener('input',()=>{shown=6;avail()});$('jk').addEventListener('change',()=>{shown=6;avail()});$('more').onclick=()=>{shown+=10;avail()};
+$('start').onclick=()=>run([...due().slice(0,20),...fresh().slice(0,8)]);
+[...PF,...PC].forEach(i=>$(i).addEventListener('change',()=>{s.pts[i]=PF.includes(i)?$(i).value:$(i).checked;save();points()}));
+$('jl').addEventListener('change',e=>{const j=s.jobs[e.target.dataset.job];if(j){if(!j.s&&+e.target.value)j.t=day();j.s=+e.target.value;save();jobs()}});
+$('jf').addEventListener('submit',e=>{e.preventDefault();const c=$('co').value.trim();if(!c)return;s.jobs.unshift({c,r:$('ro').value.trim(),t:day(),s:1});save();e.target.reset();jobs()});
+$('ex').onclick=async()=>{const t=btoa(unescape(encodeURIComponent(JSON.stringify(s))));$('io').hidden=false;$('imgo').hidden=true;$('code').value=t;$('code').select();try{await navigator.clipboard.writeText(t);$('iom').textContent='تم النسخ.'}catch{$('iom').textContent='انسخ الرمز من المربّع.'}};
+$('im').onclick=()=>{$('io').hidden=false;$('imgo').hidden=false;$('code').value='';$('code').focus();$('iom').textContent='الصق الرمز. سيحلّ محلّ التقدّم الحالي.'};
+$('imgo').onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($('code').value.trim()))));if(!o||typeof o.done!=='object'||!Array.isArray(o.jobs)||!Array.isArray(o.days))throw 0;load(o);save();all();$('io').hidden=true;$('iom').textContent='تم استرجاع تقدّمك.'}catch{$('iom').textContent='الرمز غير صحيح. تأكّد أنك نسخته كاملاً.'}};
+$('yr').innerHTML=[['الأوراق والتصديق وفحص anabin',0,3,0],['ألمانية A1 ثم A2',0,7,1],['الاستمرار نحو B1',7,5,1],['السيرة والتقديم والمقابلات',3,9,2],['طلب التأشيرة والموعد',8,4,3]].map(x=>`<div class="yr" style="--c:${PH[x[3]][1]};--s:${x[1]/12*100}%;--n:${x[2]/12*100}%"><b>${x[0]}</b> <span class="dim">من الشهر ${x[1]+1} إلى ${x[1]+x[2]}</span><div class="bar"><i></i></div></div>`).join('');
+tab(0);all();live();
+}</script></body></html>
